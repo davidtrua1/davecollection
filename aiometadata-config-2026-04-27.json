@@ -1,0 +1,4505 @@
+{
+  "version": "0.0.0-testing.20260427.5",
+  "exportedAt": "2026-04-27T23:13:53.853Z",
+  "config": {
+    "language": "es-MX",
+    "addonName": "",
+    "includeAdult": false,
+    "blurThumbs": false,
+    "showPrefix": false,
+    "showMetaProviderAttribution": false,
+    "displayAgeRating": true,
+    "showDisabledCatalogs": true,
+    "sfw": false,
+    "hideUnreleasedDigital": false,
+    "hideUnreleasedDigitalSearch": false,
+    "hideWatchedTrakt": false,
+    "hideWatchedAnilist": false,
+    "hideWatchedMdblist": false,
+    "providers": {
+      "movie": "tmdb",
+      "series": "tvdb",
+      "anime": "mal",
+      "anime_id_provider": "imdb",
+      "forceAnimeForDetectedImdb": false
+    },
+    "artProviders": {
+      "movie": {
+        "poster": "meta",
+        "background": "meta",
+        "logo": "meta"
+      },
+      "series": {
+        "poster": "meta",
+        "background": "meta",
+        "logo": "meta"
+      },
+      "anime": {
+        "poster": "meta",
+        "background": "imdb",
+        "logo": "imdb"
+      },
+      "englishArtOnly": false,
+      "originalLangFallback": false
+    },
+    "tvdbSeasonType": "default",
+    "mal": {
+      "skipFiller": false,
+      "skipRecap": false,
+      "allowEpisodeMarking": false,
+      "useImdbIdForCatalogAndSearch": false
+    },
+    "tmdb": {
+      "scrapeImdb": false,
+      "forceLatinCastNames": false
+    },
+    "apiKeys": {
+      "gemini": "",
+      "tmdb": "",
+      "tvdb": "",
+      "fanart": "",
+      "rpdb": "",
+      "topPoster": "",
+      "mdblist": "",
+      "openrouter": "",
+      "traktTokenId": "",
+      "simklTokenId": "",
+      "anilistTokenId": "",
+      "customDescriptionBlurb": ""
+    },
+    "posterRatingProvider": "rpdb",
+    "usePosterProxy": true,
+    "mdblistWatchTracking": true,
+    "anilistWatchTracking": true,
+    "simklWatchTracking": true,
+    "traktWatchTracking": true,
+    "publicmetadbWatchTracking": false,
+    "enableRatingPostersForLibrary": true,
+    "showRateMeButton": false,
+    "ageRating": "None",
+    "searchEnabled": true,
+    "sessionId": "798cc7680d864d54d47672493ec5a1a4260c8756",
+    "catalogSetupComplete": true,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "catalogs": [
+      {
+        "id": "tmdb.top",
+        "name": "TMDB Popular",
+        "type": "movie",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.top",
+        "name": "TMDB Popular",
+        "type": "series",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.trending",
+        "name": "TMDB Trending",
+        "type": "movie",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.trending",
+        "name": "TMDB Trending",
+        "type": "series",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.top_rated",
+        "name": "TMDB Top Rated",
+        "type": "movie",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.top_rated",
+        "name": "TMDB Top Rated",
+        "type": "series",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.airing_today",
+        "name": "TMDB Airing Today",
+        "type": "series",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.year",
+        "name": "TMDB By Year",
+        "type": "movie",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.year",
+        "name": "TMDB By Year",
+        "type": "series",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.language",
+        "name": "TMDB By Language",
+        "type": "movie",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tmdb.language",
+        "name": "TMDB By Language",
+        "type": "series",
+        "source": "tmdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tvdb.trending",
+        "name": "TVDB Trending",
+        "type": "movie",
+        "source": "tvdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tvdb.trending",
+        "name": "TVDB Trending",
+        "type": "series",
+        "source": "tvdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tvdb.genres",
+        "name": "TVDB Genres",
+        "type": "movie",
+        "source": "tvdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tvdb.genres",
+        "name": "TVDB Genres",
+        "type": "series",
+        "source": "tvdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tvdb.collections",
+        "name": "TVDB Collections",
+        "type": "movie",
+        "source": "tvdb",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "tvmaze.schedule",
+        "name": "TVmaze Daily Schedule",
+        "type": "series",
+        "source": "tvmaze",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.airing",
+        "name": "MAL Airing Now",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.upcoming",
+        "name": "MAL Upcoming Season",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.schedule",
+        "name": "MAL Airing Schedule",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.seasons",
+        "name": "MAL Seasons",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.80sDecade",
+        "name": "MAL Best of 80s",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.90sDecade",
+        "name": "MAL Best of 90s",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.00sDecade",
+        "name": "MAL Best of 2000s",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.10sDecade",
+        "name": "MAL Best of 2010s",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.20sDecade",
+        "name": "MAL Best of 2020s",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.genres",
+        "name": "MAL Genres",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.studios",
+        "name": "MAL By Studio",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.top_movies",
+        "name": "MAL Top Movies",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.top_series",
+        "name": "MAL Top Series",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.most_favorites",
+        "name": "MAL Most Favorites",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.most_popular",
+        "name": "MAL Most Popular",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "mal.top_anime",
+        "name": "MAL Top Anime",
+        "type": "anime",
+        "source": "mal",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.nfx",
+        "name": "Netflix (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.nfx",
+        "name": "Netflix (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.nfk",
+        "name": "Netflix Kids (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.nfk",
+        "name": "Netflix Kids (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hbm",
+        "name": "HBO Max (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hbm",
+        "name": "HBO Max (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.dnp",
+        "name": "Disney+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.dnp",
+        "name": "Disney+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.amp",
+        "name": "Prime Video (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.amp",
+        "name": "Prime Video (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.atp",
+        "name": "Apple TV+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.atp",
+        "name": "Apple TV+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.pmp",
+        "name": "Paramount+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.pmp",
+        "name": "Paramount+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.pcp",
+        "name": "Peacock Premium (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.pcp",
+        "name": "Peacock Premium (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hlu",
+        "name": "Hulu (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hlu",
+        "name": "Hulu (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.cts",
+        "name": "Curiosity Stream (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.cts",
+        "name": "Curiosity Stream (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.mgl",
+        "name": "MagellanTV (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.mgl",
+        "name": "MagellanTV (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.cru",
+        "name": "Crunchyroll (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.cru",
+        "name": "Crunchyroll (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hay",
+        "name": "Hayu (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hay",
+        "name": "Hayu (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.clv",
+        "name": "Clarovideo (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.clv",
+        "name": "Clarovideo (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.gop",
+        "name": "Globoplay (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.gop",
+        "name": "Globoplay (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hst",
+        "name": "JioHotstar (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hst",
+        "name": "JioHotstar (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.slv",
+        "name": "Sony Liv (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.slv",
+        "name": "Sony Liv (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.zee",
+        "name": "Zee5 (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.zee",
+        "name": "Zee5 (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.nlz",
+        "name": "NLZIET (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.nlz",
+        "name": "NLZIET (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.vil",
+        "name": "Videoland (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.vil",
+        "name": "Videoland (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.sst",
+        "name": "SkyShowtime (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.sst",
+        "name": "SkyShowtime (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.sky",
+        "name": "Sky Go (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.sky",
+        "name": "Sky Go (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.wow",
+        "name": "WOW (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.wow",
+        "name": "WOW (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.blv",
+        "name": "BluTV (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.blv",
+        "name": "BluTV (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.cpd",
+        "name": "Canal+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.cpd",
+        "name": "Canal+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.crv",
+        "name": "Crave (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.crv",
+        "name": "Crave (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.dpe",
+        "name": "Discovery+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.dpe",
+        "name": "Discovery+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.bet",
+        "name": "Bet+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.bet",
+        "name": "Bet+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.mub",
+        "name": "MUBI (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.mub",
+        "name": "MUBI (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.sta",
+        "name": "Starz (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.sta",
+        "name": "Starz (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.crc",
+        "name": "Criterion Channel (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.crc",
+        "name": "Criterion Channel (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hid",
+        "name": "HIDIVE (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "streaming.hid",
+        "name": "HIDIVE (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false,
+        "enableRatingPosters": true,
+        "randomizePerPage": false
+      },
+      {
+        "id": "trakt.recommendations.movies",
+        "type": "movie",
+        "name": "Trakt Recommendations",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt"
+      },
+      {
+        "id": "trakt.recommendations.shows",
+        "type": "series",
+        "name": "Trakt Recommendations",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt"
+      },
+      {
+        "id": "mdblist.86934",
+        "type": "movie",
+        "name": "Ultimas Peliculas en Streaming",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 200,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/latest-movies-digital-release",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.2194",
+        "type": "series",
+        "name": "Ultimas Series en Streaming",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 300,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/latest-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "trakt.list.4834057",
+        "type": "all",
+        "name": "Series Populares",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 250,
+          "privacy": "public",
+          "author": "justin",
+          "description": "The Trakt top 250 TV shows, based on popularity. List updated daily.",
+          "url": "https://trakt.tv/lists/4834057"
+        },
+        "displayType": "all"
+      },
+      {
+        "id": "mdblist.14",
+        "type": "movie",
+        "name": "Peliculas mas vistas esta Semana",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 66,
+          "author": "linaspurinis",
+          "url": "https://mdblist.com/lists/linaspurinis/top-watched-movies-of-the-week",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "trakt.list.2143363",
+        "type": "all",
+        "name": "Series con Mejor Rating",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 242,
+          "privacy": "public",
+          "author": "justin",
+          "description": "Top 250 TV shows, as rated by IMDB members.  List updated daily.",
+          "url": "https://trakt.tv/lists/2143363"
+        },
+        "displayType": "all"
+      },
+      {
+        "id": "trakt.list.2142753",
+        "type": "all",
+        "name": "Peliculas con Mejor Rating",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 250,
+          "privacy": "public",
+          "author": "justin",
+          "description": "Top 250 movies, as rated by regular IMDB voters. List updated daily.",
+          "url": "https://trakt.tv/lists/2142753"
+        },
+        "displayType": "all"
+      },
+      {
+        "id": "mdblist.eragos.trending-netflix-amazon-prime-video-apple-tv-disney",
+        "type": "all",
+        "name": "Popular en TODAS las Plataformas",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sourceUrl": "https://api.mdblist.com/lists/eragos/trending-netflix-amazon-prime-video-apple-tv-disney/items",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 210,
+          "author": "eragos",
+          "url": "https://mdblist.com/lists/eragos/trending-netflix-amazon-prime-video-apple-tv-disney",
+          "mediatype": "mixed"
+        },
+        "displayType": "all"
+      },
+      {
+        "id": "mdblist.3093",
+        "type": "movie",
+        "name": "Peliculas - Netflix",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 200,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/netflix-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.3082",
+        "type": "series",
+        "name": "Series - Netflix",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 300,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/netflix-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.86628",
+        "type": "movie",
+        "name": "Top Peliculas de la Semana",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 52,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/netflix-top-10-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.86620",
+        "type": "series",
+        "name": "Top Series de la Semana",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 45,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/netflix-top-10-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.3094",
+        "type": "movie",
+        "name": "Peliculas - Prime Video",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 200,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/amazon-prime-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.3088",
+        "type": "series",
+        "name": "Series - Prime Video",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 300,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/amazon-prime-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.70661",
+        "type": "movie",
+        "name": "Top 10 De la Semana (Peliculas)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 10,
+          "author": "diimaan",
+          "url": "https://mdblist.com/lists/diimaan/amazon-prime-top-10-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.70654",
+        "type": "series",
+        "name": "Top 10 de la Semana (Series)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 10,
+          "author": "diimaan",
+          "url": "https://mdblist.com/lists/diimaan/amazon-prime-top-10-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.4195",
+        "type": "movie",
+        "name": "Peliculas - HBO",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1056,
+          "author": "shaunatkins11",
+          "url": "https://mdblist.com/lists/shaunatkins11/hbo-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.3086",
+        "type": "series",
+        "name": "Series - HBO",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 300,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/hbo-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.89392",
+        "type": "movie",
+        "name": "Top Peliculas de HBO",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 69,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/hbo-top-10-movies-2",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.89310",
+        "type": "series",
+        "name": "Top Series de HBO",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 30,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/hbo-top-10-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.88317",
+        "type": "movie",
+        "name": "Peliculas - Apple TV+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 106,
+          "author": "tvgeniekodi",
+          "url": "https://mdblist.com/lists/tvgeniekodi/apple-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.88319",
+        "type": "series",
+        "name": "Series - Apple TV+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 193,
+          "author": "tvgeniekodi",
+          "url": "https://mdblist.com/lists/tvgeniekodi/apple-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.86626",
+        "type": "movie",
+        "name": "Top Peliculas de Apple TV+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 40,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/apple-tv-top-10-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.86625",
+        "type": "series",
+        "name": "Top Series de Apple TV+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 43,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/apple-tv-top-10-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.3095",
+        "type": "movie",
+        "name": "Peliculas - Disney+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 200,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/disney-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.3090",
+        "type": "series",
+        "name": "Series - Disney+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 300,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/disney-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.47292",
+        "type": "movie",
+        "name": "Animadas Disney",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 356,
+          "author": "tubeman",
+          "url": "https://mdblist.com/lists/tubeman/walt-disney-animation-studios",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.86945",
+        "type": "movie",
+        "name": "Top Peliculas de Disney+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 63,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/disney-plus-top-10-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.86946",
+        "type": "series",
+        "name": "Top Series de Disney+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 35,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/disney-plus-top-10-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.8863",
+        "type": "movie",
+        "name": "Peliculas - Paramount Plus",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 580,
+          "author": "sig1878",
+          "url": "https://mdblist.com/lists/sig1878/movies-paramount-plus",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.84238",
+        "type": "series",
+        "name": "Series - Paramount Plus",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "alaxkouad",
+          "url": "https://mdblist.com/lists/alaxkouad/paramount-shows-rx0b1rhgn2",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.89366",
+        "type": "movie",
+        "name": "Top Peliculas de Paramount+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 63,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/paramount-plus-top-10-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.89374",
+        "type": "series",
+        "name": "Top Series de Paramount+",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 29,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/paramount-plus-top-10-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.96348",
+        "type": "movie",
+        "name": "Ganadores de Oscars",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1037,
+          "author": "mgrboi",
+          "url": "https://mdblist.com/lists/mgrboi/oscar-winner-movies-mdb",
+          "mediatype": "movie"
+        },
+        "displayType": "Ganadores de Oscars"
+      },
+      {
+        "id": "mdblist.143797",
+        "type": "movie",
+        "name": "Nominados al Oscar",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 624,
+          "author": "jservs7",
+          "url": "https://mdblist.com/lists/jservs7/oscar-nominees-for-best-picture"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.99248",
+        "type": "movie",
+        "name": "Ganadores - Palme d'Or",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 98,
+          "author": "kackebob",
+          "url": "https://mdblist.com/lists/kackebob/cannes-film-festival-palme-dor"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.160239",
+        "type": "movie",
+        "name": "Ganadores - Venice",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 72,
+          "author": "nobnobz",
+          "url": "https://mdblist.com/lists/nobnobz/awards-la-mostra-venice-winners",
+          "mediatype": "movie"
+        },
+        "displayType": "Ganadores - Venice"
+      },
+      {
+        "id": "mdblist.160235",
+        "type": "movie",
+        "name": "Ganadores - BAFTA",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 80,
+          "author": "nobnobz",
+          "url": "https://mdblist.com/lists/nobnobz/awards-bafta-winners",
+          "mediatype": "movie"
+        },
+        "displayType": "Ganadores - BAFTA"
+      },
+      {
+        "id": "mdblist.159385",
+        "type": "movie",
+        "name": "Ganadores - Golden Globes",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 769,
+          "author": "nobnobz",
+          "url": "https://mdblist.com/lists/nobnobz/awards-golden-globe-winners",
+          "mediatype": "movie"
+        },
+        "displayType": "Ganadores - Golden Globes"
+      },
+      {
+        "id": "mdblist.146625",
+        "type": "movie",
+        "name": "Ganadores - Sundance",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 893,
+          "author": "atalante421",
+          "url": "https://mdblist.com/lists/atalante421/sundance-film-festival-winners",
+          "mediatype": "movie"
+        },
+        "displayType": "Ganadores - Sundance"
+      },
+      {
+        "id": "mdblist.33385",
+        "type": "movie",
+        "name": "Christopher Nolan",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 21,
+          "author": "smccrack",
+          "url": "https://mdblist.com/lists/smccrack/christopher-nolan-directed",
+          "mediatype": "movie"
+        },
+        "displayType": "Christopher Nolan"
+      },
+      {
+        "id": "mdblist.32865",
+        "type": "movie",
+        "name": "Martin Scorsese",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 70,
+          "author": "smccrack",
+          "url": "https://mdblist.com/lists/smccrack/martin-scorsese-directed",
+          "mediatype": "movie"
+        },
+        "displayType": "Martin Scorsese"
+      },
+      {
+        "id": "mdblist.91029",
+        "type": "movie",
+        "name": "David Fincher",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 14,
+          "author": "mawsa",
+          "url": "https://mdblist.com/lists/mawsa/david-fincher",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.33240",
+        "type": "movie",
+        "name": "Denis Villeneuve",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 27,
+          "author": "smccrack",
+          "url": "https://mdblist.com/lists/smccrack/denis-villeneuve-directed",
+          "mediatype": "movie"
+        },
+        "displayType": "Denis Villeneuve"
+      },
+      {
+        "id": "mdblist.139586",
+        "type": "movie",
+        "name": "Quentin Tarantino",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 15,
+          "author": "glennveenstra15",
+          "url": "https://mdblist.com/lists/glennveenstra15/directed-by-quentin-tarantino",
+          "mediatype": "movie"
+        },
+        "displayType": "Quentin Tarantino"
+      },
+      {
+        "id": "mdblist.91028",
+        "type": "movie",
+        "name": "Stanley Kubrick",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 16,
+          "author": "mawsa",
+          "url": "https://mdblist.com/lists/mawsa/stanley-kubrick",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.26355",
+        "type": "movie",
+        "name": "Wes Anderson",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 13,
+          "author": "pandahavoc",
+          "url": "https://mdblist.com/lists/pandahavoc/wes-anderson",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.13072",
+        "type": "movie",
+        "name": "Steven Spielberg",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 47,
+          "author": "deiniol39",
+          "url": "https://mdblist.com/lists/deiniol39/marvel-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "Steven Spielberg"
+      },
+      {
+        "id": "mdblist.32868",
+        "type": "movie",
+        "name": "Ridley Scott",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 48,
+          "author": "smccrack",
+          "url": "https://mdblist.com/lists/smccrack/ridley-scott-directed",
+          "mediatype": "movie"
+        },
+        "displayType": "Ridley Scott"
+      },
+      {
+        "id": "mdblist.41422",
+        "type": "movie",
+        "name": "Especiales Halloween",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 128,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/halloween-movies-the-best-of-all-time",
+          "mediatype": "movie"
+        },
+        "displayType": "Peliculas de Halloween"
+      },
+      {
+        "id": "mdblist.8113",
+        "type": "movie",
+        "name": "Especiales Navidad",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 149,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/christmas-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "Especiales Navidad"
+      },
+      {
+        "id": "mdblist.25311",
+        "type": "movie",
+        "name": "Especial de Navidad",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 257,
+          "author": "invisiblelats",
+          "url": "https://mdblist.com/lists/invisiblelats/valentines-day",
+          "mediatype": "movie"
+        },
+        "displayType": "Especial de Navidad"
+      },
+      {
+        "id": "trakt.list.4736672",
+        "type": "all",
+        "name": "Cine Argentino",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "percentage",
+        "sortDirection": "desc",
+        "metadata": {
+          "itemCount": 184,
+          "privacy": "public",
+          "author": "Garlapio",
+          "description": "",
+          "url": "https://trakt.tv/lists/4736672"
+        },
+        "displayType": "Cine Argentino"
+      },
+      {
+        "id": "trakt.list.24461494",
+        "type": "all",
+        "name": "Cine Coreano",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 142,
+          "privacy": "public",
+          "author": "bearwires",
+          "description": "100+ Korean Movies Worth Watching",
+          "url": "https://trakt.tv/lists/24461494"
+        },
+        "displayType": "Cine Coreano"
+      },
+      {
+        "id": "trakt.list.19874111",
+        "type": "all",
+        "name": "Cine Frances",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 119,
+          "privacy": "public",
+          "author": "sarek",
+          "description": "Tribute to the french cinema made by the youtube channel The Beauty Of.\r\n\r\nhttps://youtu.be/PZgamsxGtiM",
+          "url": "https://trakt.tv/lists/19874111"
+        },
+        "displayType": "Cine Frances"
+      },
+      {
+        "id": "trakt.list.2135933",
+        "type": "all",
+        "name": "Cine Japones",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 69,
+          "privacy": "public",
+          "author": "Franzisco Lopez",
+          "description": "",
+          "url": "https://trakt.tv/lists/2135933"
+        },
+        "displayType": "Cine Japones"
+      },
+      {
+        "id": "trakt.list.2537229",
+        "type": "all",
+        "name": "Cine Español",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 32,
+          "privacy": "public",
+          "author": "additup",
+          "description": "",
+          "url": "https://trakt.tv/lists/2537229"
+        },
+        "displayType": "Cine Español"
+      },
+      {
+        "id": "trakt.list.809407",
+        "type": "all",
+        "name": "Cine Italiano",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 308,
+          "privacy": "public",
+          "author": "ICamaleonte",
+          "description": "Raccolta di tutti i film italiani.\n\nAlcuni film, sono presenti nella lista di Trakt con il titolo inglese pur essendo film italiani. Questi film sono comunque stati inseriti nella lista. \n\nSe trovate altri titoli di film italiani non presenti nella lista segnalateli in modo da rendere questa lista la più completa possible.",
+          "url": "https://trakt.tv/lists/809407"
+        },
+        "displayType": "Cine Italiano"
+      },
+      {
+        "id": "mdblist.144321",
+        "type": "movie",
+        "name": "Popular 1960s Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 119,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/popular-1960s-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.55175",
+        "type": "movie",
+        "name": "Movies - Decades - 1970s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/movies-decades-1970s",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.55174",
+        "type": "movie",
+        "name": "Movies - Decades - 1980s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/movies-decades-1980s",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.55173",
+        "type": "movie",
+        "name": "Movies - Decades - 1990s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/movies-decades-1990s",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.55172",
+        "type": "movie",
+        "name": "Movies - Decades - 2000s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/movies-decades-2000s",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.55171",
+        "type": "movie",
+        "name": "Movies - Decades - 2010s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/movies-decades-2010s",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.55170",
+        "type": "movie",
+        "name": "Movies - Decades - 2020s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/movies-decades-2020s-a2h6mk0dh0",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.55700",
+        "type": "series",
+        "name": "TV Shows - Decades - 1970s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 202,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-1970s-gspag9q78u",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.55699",
+        "type": "series",
+        "name": "TV Shows - Decades - 1980s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 350,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-1980s-udm1n22fgu",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.55698",
+        "type": "series",
+        "name": "TV Shows - Decades - 1990s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 657,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-1990s-wk2af5s2c0",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.55697",
+        "type": "series",
+        "name": "TV Shows - Decades - 2000s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-2000s-oquqd7j6ws",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.55696",
+        "type": "series",
+        "name": "TV Shows - Decades - 2010s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-2010s-p3b49wwmux",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.55695",
+        "type": "series",
+        "name": "TV Shows - Decades - 2020s",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1000,
+          "author": "ryankeast",
+          "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-2020s-fexjkmd07m",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "trakt.list.1248149.movies",
+        "type": "movie",
+        "name": "Peliculas de MARVEL",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 216,
+          "privacy": "public",
+          "author": "Donxy",
+          "description": "**UPDATED** _2024-01-19_\r\n**Chronological order**                                                                                                             \r\n\r\n_(If you are new to MCU, then you should start with; Iron Man, The Incredible Hulk,\r\n                                                                                                                    Iron Man 2, Thor, Captain America and then Agent Carter.)_                                                                                                                                                                                                                                                                            \r\n\r\n\r\n-----------------------------------------------------------------------------\r\n\r\n**Includes:** \r\n\r\n- **All Movies**\r\n- **Marvel One-Shots**\r\n -  _Agent Carter_\r\n -  _A Funny Thing Happened on the Way to Thor's Hammer_\r\n -  _The Consultant_\r\n -  _Item 47_\r\n -  _All Hail the King_\r\n- **Specials/Shorts**\r\n -  _WHIH World News_\r\n -  _Slingshot_ \r\n- **Netflix Series**\r\n -  _**Marvel's** Daredevil_ \r\n -  _**Marvel's** Jessica Jones_\r\n -  _**Marvel's** Luke Cage_\r\n -  _**Marvel's** Iron Fist_\r\n -  _**Marvel's** Defenders_\r\n  -  _**Marvel's** The Punisher_\r\n- **ABC**\r\n - _**Marvel's** Inhumans_\r\n -  _**Marvel's** Agent Carter_\r\n - _**Marvel's** Agents of S.H.I.E.L.D._\r\n- **Hulu**\r\n - _**Marvel's** Runaways_\r\n- **Freeform**\r\n - _**Marvel's** Cloak & Dagger_\r\n\r\n-----------------------------------------------------------------------------\r\n\r\n**Stark Expo 1974** - commercial for Stark Expo 1974 in Flushing Meadows in New York.\r\nThere are four different **Stark Expo 2010** videos:\r\n\r\n -  Stark Expo 2010 - CordCo\r\n -  Stark Expo 2010 - Fujikawa\r\n -  Stark Expo 2010 - Better Living Through Technology\r\n -  Stark Expo 2010 - Accutech\r\n\r\nThey take place during Iron Man 2 and you can easily find them by googling for them.\r\n\r\n**Peggy Carter’s** 1953 Smithsonian Interview - Where Carter is being interviewed about Steve Rogers (can be found at youtube)\r\n\r\n**S.H.I.E.L.D** spin-off mini-series **Slingshot** can be found at ABC's youtube channel. \r\n\r\n**Peter's To-Do List** (Short Film - Spider-Man: Far From Home - Blu-Ray) - short extra clip when Peter is picking up his passport.\r\n\r\n**Novels**:\r\n\r\n- **Captain Marvel Vol. 1:** Higher, Further, Faster, More\r\n- **Marvel's Captain Marvel:** Starforce on the Rise\r\n- **Marvel's Avengers: Infinity War:** The Heroes' Journey\r\n- **Ant-Man and the Wasp** - The Heroes' Journey\r\n- **Marvel's Avengers: Infinity War:** The Cosmic Quest Vol. 1: Beginning\r\n- **Marvel's Avengers: Endgame:** The Pirate Angel, the Talking Tree, and Captain Rabbit\r\n- **Avengers - Infinity War:** The Cosmic Quest - Volume Two: Aftermath\r\n- **Spider-Man - Far From Home:** Peter and Ned's Ultimate Travel Journal\r\n\r\n-----------------------------------------------------------------------------\r\n_(haven't updated the tie-in comics)_\r\n_**Marvel Cinematic Universe** (#1-4) tie-in comics_ :\r\n\r\n- **Avengers: Road to Marvel's The Avengers**:\r\n - Iron Man: I Am Iron Man! #1-2\r\n - Iron Man 2: Public Identity #1-3\r\n - Iron Man 2: Agents of S.H.I.E.L.D. #1\r\n - Captain America: First Vengeance #1-4\r\n- **Marvel's The Avengers Prelude: Fury's Big Week**:\r\n - The Avengers - Prelude: Fury's Big Week #1-4\r\n- **Marvel's The Avengers Prelude: Black Widow Strikes**:\r\n - The Avengers - Prelude: Black Widow Strikes #1-3\r\n- **Marvel's Iron Man 3 Prelude**:\r\n - Iron Man 2 Adaptation #1-2\r\n - Iron Man 3 Prelude #1-2\r\n- **Marvel's Thor: The Dark World Prelude**:\r\n - Thor Adaptation #1-2\r\n - Thor: The Dark World Prelude #1-2\r\n- **Marvel's Captain America: The Winter Soldier Prelude**:\r\n - Captain America: The First Avenger Adaptation #1-2\r\n - Captain America: The Winter Soldier Infinite #1\r\n- **Marvel's Guardians of the Galaxy Prelude**:\r\n - Guardians of the Galaxy – _Dangerous Prey Infinite #1_\r\n - Guardians of the Galaxy Prelude #1-2\r\n- **Marvel's Avengers: Age of Ultron Prelude**:\r\n - The Avengers Adaptation #1-2\r\n - Avengers: Age of Ultron – _This Sceptre'd Isle Infinite #1_\r\n- **Marvel's Ant-Man Prelude**:\r\n - Ant-Man Prelude #1-2\r\n - Ant-Man – Scott Lang: Small Time Infinite #1\r\n- **Marvel's Jessica Jones Prelude**:\r\n - Marvel's Jessica Jones #1\r\n- **Captain America: Civil War Prelude**:\r\n - Captain America: Civil War Prelude #1-4\r\n - Captain America: Civil War Prelude Infinite #1\r\n- **Doctor Strange Prelude**:\r\n - Marvel's Doctor Strange Prelude #1-2\r\n - Marvel's Doctor Strange Prelude Infinite Comic – The Zealot #1\r\n- **Guardians of the Galaxy Vol. 2 Prelude**:\r\n - Marvel's Guardians of the Galaxy Vol. 2 Prelude #1-2\r\n- **Spider-Man: Homecoming Prelude**:\r\n - Spider-Man: Homecoming Prelude #1-2\r\n- **Thor: Ragnarok Prelude**:\r\n - Marvel's Thor: Ragnarok Prelude #1-4\r\n- **Marvel's Black Panther Prelude**:\r\n - Marvel's Black Panther Prelude #1-2\r\n- **Marvel's Avengers: Infinity War Prelude**:\r\n - Avengers - Infinity War: Prelude #1-2\r\n- **Ant-Man and the Wasp Prelude**:\r\n - Ant-Man and the Wasp - Prelude #1-2\r\n- **Captain Marvel Prelude**:\r\n - Marvel's Captain Marvel Prelude #1\r\n- **Avengers: Endgame Prelude **:\r\n - Avengers: Endgame Prelude #1-3\r\n- **Spider-Man: Far From Home Prelude**:\r\n - Spider-Man: Far From Home Prelude #1-2\r\n- **Black Widow: Prelude**:\r\n - Black Widow: Prelude #1-2\r\n\r\n\r\n-----------------------------------------------------------------------------",
+          "url": "https://trakt.tv/lists/1248149"
+        },
+        "displayType": "Peliculas de MARVEL"
+      },
+      {
+        "id": "trakt.list.1248149.series",
+        "type": "series",
+        "name": "Series de MARVEL",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 216,
+          "privacy": "public",
+          "author": "Donxy",
+          "description": "**UPDATED** _2024-01-19_\r\n**Chronological order**                                                                                                             \r\n\r\n_(If you are new to MCU, then you should start with; Iron Man, The Incredible Hulk,\r\n                                                                                                                    Iron Man 2, Thor, Captain America and then Agent Carter.)_                                                                                                                                                                                                                                                                            \r\n\r\n\r\n-----------------------------------------------------------------------------\r\n\r\n**Includes:** \r\n\r\n- **All Movies**\r\n- **Marvel One-Shots**\r\n -  _Agent Carter_\r\n -  _A Funny Thing Happened on the Way to Thor's Hammer_\r\n -  _The Consultant_\r\n -  _Item 47_\r\n -  _All Hail the King_\r\n- **Specials/Shorts**\r\n -  _WHIH World News_\r\n -  _Slingshot_ \r\n- **Netflix Series**\r\n -  _**Marvel's** Daredevil_ \r\n -  _**Marvel's** Jessica Jones_\r\n -  _**Marvel's** Luke Cage_\r\n -  _**Marvel's** Iron Fist_\r\n -  _**Marvel's** Defenders_\r\n  -  _**Marvel's** The Punisher_\r\n- **ABC**\r\n - _**Marvel's** Inhumans_\r\n -  _**Marvel's** Agent Carter_\r\n - _**Marvel's** Agents of S.H.I.E.L.D._\r\n- **Hulu**\r\n - _**Marvel's** Runaways_\r\n- **Freeform**\r\n - _**Marvel's** Cloak & Dagger_\r\n\r\n-----------------------------------------------------------------------------\r\n\r\n**Stark Expo 1974** - commercial for Stark Expo 1974 in Flushing Meadows in New York.\r\nThere are four different **Stark Expo 2010** videos:\r\n\r\n -  Stark Expo 2010 - CordCo\r\n -  Stark Expo 2010 - Fujikawa\r\n -  Stark Expo 2010 - Better Living Through Technology\r\n -  Stark Expo 2010 - Accutech\r\n\r\nThey take place during Iron Man 2 and you can easily find them by googling for them.\r\n\r\n**Peggy Carter’s** 1953 Smithsonian Interview - Where Carter is being interviewed about Steve Rogers (can be found at youtube)\r\n\r\n**S.H.I.E.L.D** spin-off mini-series **Slingshot** can be found at ABC's youtube channel. \r\n\r\n**Peter's To-Do List** (Short Film - Spider-Man: Far From Home - Blu-Ray) - short extra clip when Peter is picking up his passport.\r\n\r\n**Novels**:\r\n\r\n- **Captain Marvel Vol. 1:** Higher, Further, Faster, More\r\n- **Marvel's Captain Marvel:** Starforce on the Rise\r\n- **Marvel's Avengers: Infinity War:** The Heroes' Journey\r\n- **Ant-Man and the Wasp** - The Heroes' Journey\r\n- **Marvel's Avengers: Infinity War:** The Cosmic Quest Vol. 1: Beginning\r\n- **Marvel's Avengers: Endgame:** The Pirate Angel, the Talking Tree, and Captain Rabbit\r\n- **Avengers - Infinity War:** The Cosmic Quest - Volume Two: Aftermath\r\n- **Spider-Man - Far From Home:** Peter and Ned's Ultimate Travel Journal\r\n\r\n-----------------------------------------------------------------------------\r\n_(haven't updated the tie-in comics)_\r\n_**Marvel Cinematic Universe** (#1-4) tie-in comics_ :\r\n\r\n- **Avengers: Road to Marvel's The Avengers**:\r\n - Iron Man: I Am Iron Man! #1-2\r\n - Iron Man 2: Public Identity #1-3\r\n - Iron Man 2: Agents of S.H.I.E.L.D. #1\r\n - Captain America: First Vengeance #1-4\r\n- **Marvel's The Avengers Prelude: Fury's Big Week**:\r\n - The Avengers - Prelude: Fury's Big Week #1-4\r\n- **Marvel's The Avengers Prelude: Black Widow Strikes**:\r\n - The Avengers - Prelude: Black Widow Strikes #1-3\r\n- **Marvel's Iron Man 3 Prelude**:\r\n - Iron Man 2 Adaptation #1-2\r\n - Iron Man 3 Prelude #1-2\r\n- **Marvel's Thor: The Dark World Prelude**:\r\n - Thor Adaptation #1-2\r\n - Thor: The Dark World Prelude #1-2\r\n- **Marvel's Captain America: The Winter Soldier Prelude**:\r\n - Captain America: The First Avenger Adaptation #1-2\r\n - Captain America: The Winter Soldier Infinite #1\r\n- **Marvel's Guardians of the Galaxy Prelude**:\r\n - Guardians of the Galaxy – _Dangerous Prey Infinite #1_\r\n - Guardians of the Galaxy Prelude #1-2\r\n- **Marvel's Avengers: Age of Ultron Prelude**:\r\n - The Avengers Adaptation #1-2\r\n - Avengers: Age of Ultron – _This Sceptre'd Isle Infinite #1_\r\n- **Marvel's Ant-Man Prelude**:\r\n - Ant-Man Prelude #1-2\r\n - Ant-Man – Scott Lang: Small Time Infinite #1\r\n- **Marvel's Jessica Jones Prelude**:\r\n - Marvel's Jessica Jones #1\r\n- **Captain America: Civil War Prelude**:\r\n - Captain America: Civil War Prelude #1-4\r\n - Captain America: Civil War Prelude Infinite #1\r\n- **Doctor Strange Prelude**:\r\n - Marvel's Doctor Strange Prelude #1-2\r\n - Marvel's Doctor Strange Prelude Infinite Comic – The Zealot #1\r\n- **Guardians of the Galaxy Vol. 2 Prelude**:\r\n - Marvel's Guardians of the Galaxy Vol. 2 Prelude #1-2\r\n- **Spider-Man: Homecoming Prelude**:\r\n - Spider-Man: Homecoming Prelude #1-2\r\n- **Thor: Ragnarok Prelude**:\r\n - Marvel's Thor: Ragnarok Prelude #1-4\r\n- **Marvel's Black Panther Prelude**:\r\n - Marvel's Black Panther Prelude #1-2\r\n- **Marvel's Avengers: Infinity War Prelude**:\r\n - Avengers - Infinity War: Prelude #1-2\r\n- **Ant-Man and the Wasp Prelude**:\r\n - Ant-Man and the Wasp - Prelude #1-2\r\n- **Captain Marvel Prelude**:\r\n - Marvel's Captain Marvel Prelude #1\r\n- **Avengers: Endgame Prelude **:\r\n - Avengers: Endgame Prelude #1-3\r\n- **Spider-Man: Far From Home Prelude**:\r\n - Spider-Man: Far From Home Prelude #1-2\r\n- **Black Widow: Prelude**:\r\n - Black Widow: Prelude #1-2\r\n\r\n\r\n-----------------------------------------------------------------------------",
+          "url": "https://trakt.tv/lists/1248149"
+        },
+        "displayType": "Series de MARVEL"
+      },
+      {
+        "id": "trakt.list.9429560",
+        "type": "all",
+        "name": "Peliculas de DC",
+        "enabled": true,
+        "showInHome": true,
+        "source": "trakt",
+        "sort": "random",
+        "sortDirection": "asc",
+        "metadata": {
+          "itemCount": 29,
+          "privacy": "public",
+          "author": "Ljransom",
+          "description": "",
+          "url": "https://trakt.tv/lists/9429560"
+        },
+        "displayType": "Peliculas de DC"
+      },
+      {
+        "id": "mdblist.125115",
+        "type": "all",
+        "name": "Peliculas de Star Wars",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 27,
+          "author": "andyhawks",
+          "url": "https://mdblist.com/lists/andyhawks/universe-star-wars-complete"
+        },
+        "displayType": "Peliculas de Star Wars"
+      },
+      {
+        "id": "mdblist.94304",
+        "type": "movie",
+        "name": "Peliculas de SDLA y Hobbit",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 6,
+          "author": "spudhead15",
+          "url": "https://mdblist.com/lists/spudhead15/lord-of-the-rings-and-hobbit-collection",
+          "mediatype": "movie"
+        },
+        "displayType": "Peliculas de SDLA y Hobbit"
+      },
+      {
+        "id": "mdblist.102972",
+        "type": "movie",
+        "name": "Peliculas de Harry Potter",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 11,
+          "author": "thebirdod",
+          "url": "https://mdblist.com/lists/thebirdod/harry-potter-collection",
+          "mediatype": "movie"
+        },
+        "displayType": "Peliculas de Harry Potter"
+      },
+      {
+        "id": "mdblist.29466",
+        "type": "movie",
+        "name": "Peliculas de Avatar",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 5,
+          "author": "emilyncards",
+          "url": "https://mdblist.com/lists/emilyncards/avatar",
+          "mediatype": "movie"
+        },
+        "displayType": "Peliculas de Avatar"
+      },
+      {
+        "id": "mdblist.125142",
+        "type": "movie",
+        "name": "Peliculas de The Matrix",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 5,
+          "author": "andyhawks",
+          "url": "https://mdblist.com/lists/andyhawks/universe-the-matrix"
+        },
+        "displayType": "Peliculas de The Matrix"
+      },
+      {
+        "id": "mdblist.162090",
+        "type": "movie",
+        "name": "Peliculas de 007:James Bond",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 27,
+          "author": "kaltubaiekh",
+          "url": "https://mdblist.com/lists/kaltubaiekh/007james-bond"
+        },
+        "displayType": "Peliculas de 007:James Bond"
+      },
+      {
+        "id": "mdblist.106406",
+        "type": "movie",
+        "name": "Peliculas de Fast & Furious",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 12,
+          "author": "inshanemagic",
+          "url": "https://mdblist.com/lists/inshanemagic/the-fast-furious-franchise"
+        },
+        "displayType": "Peliculas de Fast & Furious"
+      },
+      {
+        "id": "mdblist.159926",
+        "type": "movie",
+        "name": "Peliculas de Transformers",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 9,
+          "author": "nobnobz",
+          "url": "https://mdblist.com/lists/nobnobz/collection-transformers"
+        },
+        "displayType": "Peliculas de Transformers"
+      },
+      {
+        "id": "mdblist.102982",
+        "type": "movie",
+        "name": "Peliculas de Jurassic Park",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 7,
+          "author": "thebirdod",
+          "url": "https://mdblist.com/lists/thebirdod/jurassic-park-collection",
+          "mediatype": "movie"
+        },
+        "displayType": "Peliculas de Jurassic Park"
+      },
+      {
+        "id": "mdblist.20714",
+        "type": "movie",
+        "name": "Peliculas de Indiana Jones",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 13,
+          "author": "slimshizn",
+          "url": "https://mdblist.com/lists/slimshizn/indiana-jones",
+          "mediatype": "movie"
+        },
+        "displayType": "Peliculas de Indiana Jones"
+      },
+      {
+        "id": "mdblist.82145",
+        "type": "movie",
+        "name": "Peliculas de Pirates of the Caribbean",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 5,
+          "author": "aaron713",
+          "url": "https://mdblist.com/lists/aaron713/pirates-of-the-caribbean-collection",
+          "mediatype": "movie"
+        },
+        "displayType": "Peliculas de Pirates of the Caribbean"
+      },
+      {
+        "id": "mdblist.125136",
+        "type": "all",
+        "name": "Peliculas de Planet of the Apes",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 12,
+          "author": "andyhawks",
+          "url": "https://mdblist.com/lists/andyhawks/universe-planet-of-the-apes"
+        },
+        "displayType": "Peliculas de Planet of the Apes"
+      },
+      {
+        "id": "mdblist.85225",
+        "type": "movie",
+        "name": "Conjuring Collection",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 10,
+          "author": "aaron713",
+          "url": "https://mdblist.com/lists/aaron713/conjuring-collection",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.163125",
+        "type": "movie",
+        "name": "Halloween Saga",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 13,
+          "author": "sam_thomas_kk",
+          "url": "https://mdblist.com/lists/sam_thomas_kk/halloween-saga"
+        }
+      },
+      {
+        "id": "mdblist.59789",
+        "type": "movie",
+        "name": "Friday the 13th Collection",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 11,
+          "author": "wheezer0610",
+          "url": "https://mdblist.com/lists/wheezer0610/friday-the-13th-collection",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.135045",
+        "type": "movie",
+        "name": "A Nightmare on Elm Street Collection",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 8,
+          "author": "whitemagica",
+          "url": "https://mdblist.com/lists/whitemagica/a-nightmare-on-elm-street-collection-umr1cne3i9"
+        }
+      },
+      {
+        "id": "mdblist.11227",
+        "type": "movie",
+        "name": "Saw Collection",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 11,
+          "author": "magicnorris",
+          "url": "https://mdblist.com/lists/magicnorris/saw-collection",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.42149",
+        "type": "movie",
+        "name": "Scream Series",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 7,
+          "author": "jimmerzz",
+          "url": "https://mdblist.com/lists/jimmerzz/scream-series",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.153952",
+        "type": "all",
+        "name": "Chucky Collection",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 8,
+          "author": "nobnob",
+          "url": "https://mdblist.com/lists/nobnob/chucky-collection"
+        }
+      },
+      {
+        "id": "mdblist.119166",
+        "type": "movie",
+        "name": "Toy Story - Movie Series",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 12,
+          "author": "kennyg10",
+          "url": "https://mdblist.com/lists/kennyg10/toy-story-movie-series"
+        }
+      },
+      {
+        "id": "mdblist.119145",
+        "type": "movie",
+        "name": "Shrek - Movie Series",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 10,
+          "author": "kennyg10",
+          "url": "https://mdblist.com/lists/kennyg10/shrek-movie-series"
+        }
+      },
+      {
+        "id": "mdblist.57176",
+        "type": "movie",
+        "name": "Robert De Niro",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 211,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/robert-de-niro",
+          "mediatype": "movie"
+        },
+        "displayType": "Robert De Niro"
+      },
+      {
+        "id": "mdblist.57177",
+        "type": "movie",
+        "name": "Al Pacino",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 119,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/al-pacino",
+          "mediatype": "movie"
+        },
+        "displayType": "Al Pacino"
+      },
+      {
+        "id": "mdblist.57175",
+        "type": "movie",
+        "name": "Jack Nicholson",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 115,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/jack-nicholson",
+          "mediatype": "movie"
+        },
+        "displayType": "Jack Nicholson"
+      },
+      {
+        "id": "mdblist.29067",
+        "type": "movie",
+        "name": "Meryl Streep",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 141,
+          "author": "morinphen",
+          "url": "https://mdblist.com/lists/morinphen/meryl-streep",
+          "mediatype": "movie"
+        },
+        "displayType": "Meryl Streep"
+      },
+      {
+        "id": "mdblist.57179",
+        "type": "movie",
+        "name": "Anthony Hopkins",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 157,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/anthony-hopkins",
+          "mediatype": "movie"
+        },
+        "displayType": "Anthony Hopkins"
+      },
+      {
+        "id": "mdblist.57185",
+        "type": "movie",
+        "name": "Morgan Freeman",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 185,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/morgan-freeman",
+          "mediatype": "movie"
+        },
+        "displayType": "Morgan Freeman"
+      },
+      {
+        "id": "mdblist.15173",
+        "type": "movie",
+        "name": "Tom Hanks",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 175,
+          "author": "arcollier",
+          "url": "https://mdblist.com/lists/arcollier/tom-hanks",
+          "mediatype": "movie"
+        },
+        "displayType": "Tom Hanks"
+      },
+      {
+        "id": "mdblist.116366",
+        "type": "movie",
+        "name": "Daniel Day-Lewis",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 34,
+          "author": "bryan513",
+          "url": "https://mdblist.com/lists/bryan513/the-mask",
+          "mediatype": "movie"
+        },
+        "displayType": "Daniel Day-Lewis"
+      },
+      {
+        "id": "mdblist.55447",
+        "type": "movie",
+        "name": "Leonardo Dicaprio",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 74,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/leonardo-dicaprio-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "Leonardo Dicaprio"
+      },
+      {
+        "id": "mdblist.57202",
+        "type": "movie",
+        "name": "Christian Bale",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 75,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/christian-bale",
+          "mediatype": "movie"
+        },
+        "displayType": "Christian Bale"
+      },
+      {
+        "id": "mdblist.77131",
+        "type": "movie",
+        "name": "Jake Gyllenhaal",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 72,
+          "author": "andyjacoo",
+          "url": "https://mdblist.com/lists/andyjacoo/jake-gyllenhaal-2kin4hpskb",
+          "mediatype": "movie"
+        },
+        "displayType": "Jake Gyllenhaal"
+      },
+      {
+        "id": "mdblist.157927",
+        "type": "movie",
+        "name": "Ryan Gosling",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 46,
+          "author": "billryan",
+          "url": "https://mdblist.com/lists/billryan/ryan-gosling-films",
+          "mediatype": "movie"
+        },
+        "displayType": "Ryan Gosling"
+      },
+      {
+        "id": "mdblist.71297",
+        "type": "movie",
+        "name": "Adam Sandler",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 117,
+          "author": "jray371",
+          "url": "https://mdblist.com/lists/jray371/adam-sandler-movies",
+          "mediatype": "movie"
+        },
+        "displayType": "Adam Sandler"
+      },
+      {
+        "id": "mdblist.57200",
+        "type": "movie",
+        "name": "Joaquin Phoenix",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 62,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/joaquin-phoenix",
+          "mediatype": "movie"
+        },
+        "displayType": "Joaquin Phoenix"
+      },
+      {
+        "id": "mdblist.1397",
+        "type": "movie",
+        "name": "Chalamet",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 20,
+          "author": "relkins077",
+          "url": "https://mdblist.com/lists/relkins077/chalamet",
+          "mediatype": "movie"
+        },
+        "displayType": "Chalamet"
+      },
+      {
+        "id": "mdblist.120264",
+        "type": "movie",
+        "name": "Cate Blanchett",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 116,
+          "author": "jossbosses",
+          "url": "https://mdblist.com/lists/jossbosses/cate-blanchett",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.114401",
+        "type": "movie",
+        "name": "Scarlett Johansson's movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 97,
+          "author": "caballitopalo",
+          "url": "https://mdblist.com/lists/caballitopalo/scarlett-johanssons-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.nobnobz.actor-florence-pugh-t50c8h9o4g",
+        "type": "all",
+        "name": "[Actor] Florence Pugh",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sourceUrl": "https://api.mdblist.com/lists/nobnobz/actor-florence-pugh-t50c8h9o4g/items",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 23,
+          "author": "nobnobz",
+          "url": "https://mdblist.com/lists/nobnobz/actor-florence-pugh-t50c8h9o4g",
+          "mediatype": "mixed"
+        }
+      },
+      {
+        "id": "mdblist.76456",
+        "type": "movie",
+        "name": "Margot Robbie",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 38,
+          "author": "itsall4meplease",
+          "url": "https://mdblist.com/lists/itsall4meplease/margot-robbie",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.100770",
+        "type": "movie",
+        "name": "Natalie Portman Month",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 69,
+          "author": "reachingout",
+          "url": "https://mdblist.com/lists/reachingout/natalie-portman-month",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.129150",
+        "type": "movie",
+        "name": "Emma Stone Collection",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 50,
+          "author": "hschulein-yahoo-com",
+          "url": "https://mdblist.com/lists/hschulein-yahoo-com/emma-stone-collection",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.141663",
+        "type": "movie",
+        "name": "Sydney Sweeney Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 31,
+          "author": "nobnob",
+          "url": "https://mdblist.com/lists/nobnob/sydney-sweeney"
+        }
+      },
+      {
+        "id": "mdblist.140720",
+        "type": "movie",
+        "name": "Amy Adams",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 47,
+          "author": "streamm1",
+          "url": "https://mdblist.com/lists/streamm1/amy-adams-mngtggtvhl"
+        }
+      },
+      {
+        "id": "mdblist.128758",
+        "type": "movie",
+        "name": "Jessica Chastain Collection",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 73,
+          "author": "jarvis-15970850",
+          "url": "https://mdblist.com/lists/jarvis-15970850/jessica-chastain-collection",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.147943",
+        "type": "movie",
+        "name": "Saoirse Ronan",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 39,
+          "author": "shushundra",
+          "url": "https://mdblist.com/lists/shushundra/saoirse-ronan",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.140936",
+        "type": "movie",
+        "name": "Anya Taylor-Joy",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 18,
+          "author": "streamm1",
+          "url": "https://mdblist.com/lists/streamm1/anya-taylor-joy-zs4e5yzyth"
+        }
+      },
+      {
+        "id": "mdblist.147936",
+        "type": "movie",
+        "name": "Willem Dafoe",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 212,
+          "author": "shushundra",
+          "url": "https://mdblist.com/lists/shushundra/willem-dafoe",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.74343",
+        "type": "movie",
+        "name": "Gary Oldman",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 79,
+          "author": "tm1975",
+          "url": "https://mdblist.com/lists/tm1975/gary-oldman",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.57203",
+        "type": "movie",
+        "name": "Edward Norton",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 71,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/edward-norton",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.29068",
+        "type": "movie",
+        "name": "ralph fiennes",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 102,
+          "author": "morinphen",
+          "url": "https://mdblist.com/lists/morinphen/ralph-fiennes",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.57190",
+        "type": "movie",
+        "name": "Philip Seymour Hoffman",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 76,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/philip-seymour-hoffman",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.162317",
+        "type": "movie",
+        "name": "Steve Buscemi",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 61,
+          "author": "siriusblack1979",
+          "url": "https://mdblist.com/lists/siriusblack1979/steve"
+        }
+      },
+      {
+        "id": "mdblist.5820",
+        "type": "movie",
+        "name": "sacha baron cohen movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 35,
+          "author": "cloudq",
+          "url": "https://mdblist.com/lists/cloudq/sacha-baron-cohen-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.147972",
+        "type": "movie",
+        "name": "Austin Butler",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 33,
+          "author": "shushundra",
+          "url": "https://mdblist.com/lists/shushundra/austin-butler",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.126438",
+        "type": "movie",
+        "name": "Zendaya",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 35,
+          "author": "jossbosses",
+          "url": "https://mdblist.com/lists/jossbosses/zendaya",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.nobnobz.actor-jenna-ortega-0wcv8pn3iq",
+        "type": "all",
+        "name": "[Actor] Jenna Ortega",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sourceUrl": "https://api.mdblist.com/lists/nobnobz/actor-jenna-ortega-0wcv8pn3iq/items",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 24,
+          "author": "nobnobz",
+          "url": "https://mdblist.com/lists/nobnobz/actor-jenna-ortega-0wcv8pn3iq",
+          "mediatype": "mixed"
+        }
+      },
+      {
+        "id": "mdblist.147964",
+        "type": "movie",
+        "name": "Marion Cotillard",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 109,
+          "author": "shushundra",
+          "url": "https://mdblist.com/lists/shushundra/marion-cotillard",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.128308",
+        "type": "movie",
+        "name": "ricardo darin",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 71,
+          "author": "eraldosergio",
+          "url": "https://mdblist.com/lists/eraldosergio/ricardo-darin",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.57191",
+        "type": "movie",
+        "name": "Russell Crowe",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 96,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/russell-crowe",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.120262",
+        "type": "movie",
+        "name": "Charlize Theron",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 75,
+          "author": "jossbosses",
+          "url": "https://mdblist.com/lists/jossbosses/charlize-theron",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.nobnobz.actor-nicole-kidman-qco4xujrif",
+        "type": "all",
+        "name": "[Actor] Nicole Kidman",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sourceUrl": "https://api.mdblist.com/lists/nobnobz/actor-nicole-kidman-qco4xujrif/items",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 55,
+          "author": "nobnobz",
+          "url": "https://mdblist.com/lists/nobnobz/actor-nicole-kidman-qco4xujrif",
+          "mediatype": "mixed"
+        }
+      },
+      {
+        "id": "mdblist.147950",
+        "type": "movie",
+        "name": "Idris Elba",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 95,
+          "author": "shushundra",
+          "url": "https://mdblist.com/lists/shushundra/idris-elba",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.120258",
+        "type": "movie",
+        "name": "Gal Gadot",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 32,
+          "author": "jossbosses",
+          "url": "https://mdblist.com/lists/jossbosses/gal-gadot",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.95727",
+        "type": "movie",
+        "name": "Actress - Emily Blunt",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 18,
+          "author": "jarvis-15332490",
+          "url": "https://mdblist.com/lists/jarvis-15332490/actress-emily-blunt",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.10317",
+        "type": "movie",
+        "name": "Bruce Lee Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 68,
+          "author": "cyberpoison",
+          "url": "https://mdblist.com/lists/cyberpoison/bruce-lee-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.7227",
+        "type": "movie",
+        "name": "Jackie Chan List Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 198,
+          "author": "cyberpoison",
+          "url": "https://mdblist.com/lists/cyberpoison/jackie-chan-list-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.112516",
+        "type": "movie",
+        "name": "The Best John Candy Movies.",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 68,
+          "author": "sadpandas",
+          "url": "https://mdblist.com/lists/sadpandas/the-best-john-candy-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.39097",
+        "type": "movie",
+        "name": "Sandra Bullock",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 57,
+          "author": "brownlkt",
+          "url": "https://mdblist.com/lists/brownlkt/sandra-bullock",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.57220",
+        "type": "movie",
+        "name": "Mel Gibson",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 97,
+          "author": "mokono",
+          "url": "https://mdblist.com/lists/mokono/mel-gibson",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.32864",
+        "type": "movie",
+        "name": "Guillermo del Toro Directed",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 17,
+          "author": "smccrack",
+          "url": "https://mdblist.com/lists/smccrack/guillermo-del-toro-directed",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.75973",
+        "type": "movie",
+        "name": "Tim Burton",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 20,
+          "author": "vancityguy",
+          "url": "https://mdblist.com/lists/vancityguy/tim-burton",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.152380",
+        "type": "movie",
+        "name": "St. Patrick's Day Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 49,
+          "author": "pilgrimhk",
+          "url": "https://mdblist.com/lists/pilgrimhk/st-patricks-day-movies"
+        }
+      },
+      {
+        "id": "mdblist.121112",
+        "type": "movie",
+        "name": "Thanksgiving",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 89,
+          "author": "w2dwave",
+          "url": "https://mdblist.com/lists/w2dwave/thanksgiving"
+        }
+      },
+      {
+        "id": "letterboxd.dRMdQ",
+        "type": "movie",
+        "name": "Dia De Los Muertos",
+        "enabled": true,
+        "showInHome": true,
+        "source": "letterboxd",
+        "cacheTTL": 86400,
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 9,
+          "isWatchlist": false,
+          "identifier": "dRMdQ",
+          "url": "https://letterboxd.com/leepete/list/dia-de-los-muertos/"
+        }
+      },
+      {
+        "id": "letterboxd.479Zo",
+        "type": "movie",
+        "name": "United Kingdom",
+        "enabled": true,
+        "showInHome": true,
+        "source": "letterboxd",
+        "cacheTTL": 86400,
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 200,
+          "isWatchlist": false,
+          "identifier": "479Zo",
+          "url": "https://letterboxd.com/godspeed/list/united-kingdom/"
+        }
+      },
+      {
+        "id": "mdblist.165498",
+        "type": "movie",
+        "name": "Germany Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 9028,
+          "author": "itsdrewy97",
+          "url": "https://mdblist.com/lists/itsdrewy97/germany",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.64637",
+        "type": "movie",
+        "name": "Mexico (Movies)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1032,
+          "author": "mxtrakttv",
+          "url": "https://mdblist.com/lists/mxtrakttv/mexico-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.136413",
+        "type": "movie",
+        "name": "Brazilian Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 5961,
+          "author": "biracosme",
+          "url": "https://mdblist.com/lists/biracosme/brazilian-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.2407",
+        "type": "movie",
+        "name": "Action Movies (Top Rated From 1980 to Today)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 537,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/latest-hd-action-movies-from-1980-to-today",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.91213",
+        "type": "series",
+        "name": "Popular Action Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/action-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.2408",
+        "type": "movie",
+        "name": "Drama Movies (Top Rated From 1980 to Today)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 3870,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/latest-hd-drama-movies-from-1980-to-today",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.3123",
+        "type": "series",
+        "name": "Drama Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/drama-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.2195",
+        "type": "movie",
+        "name": "Comedy Movies (Top Rated From 1960 To Today)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 4149,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/comedy-movies-2001-2020",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.3122",
+        "type": "series",
+        "name": "Comedy Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 300,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/comedy-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.91893",
+        "type": "movie",
+        "name": "Popular Thriller Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/thriller-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.91894",
+        "type": "series",
+        "name": "Popular Thriller Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/thriller-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.2410",
+        "type": "movie",
+        "name": "Horror Movies (Top Rated From 1960 to Today)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 900,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/latest-hd-horror-movies-top-rated-from-1980-to-today",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.3124",
+        "type": "series",
+        "name": "Horror Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 135,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/horror-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.2412",
+        "type": "movie",
+        "name": "Fantasy/Sci-Fi Movies (Top Rated From 1980 to Today)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 898,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/latest-hd-fantasy-sci-fi-movies-top-rated-from-1980-to-today",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.3125",
+        "type": "series",
+        "name": "Sci-Fi Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 139,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/sci-fi-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.128262",
+        "type": "movie",
+        "name": "Popular Romance Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/popular-romance-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.128265",
+        "type": "series",
+        "name": "Popular Romance Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 200,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/popular-romance-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.121922",
+        "type": "movie",
+        "name": "Popular Animation/Anime Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/animationanime-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.121921",
+        "type": "series",
+        "name": "Popular Animation/Anime Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 500,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/animationanime-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.6552",
+        "type": "series",
+        "name": "Documentales",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 686,
+          "author": "traccker",
+          "url": "https://mdblist.com/lists/traccker/documentales-747a915a-be9c-4eb0-a3e6-79fbbeac7db2",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.2416",
+        "type": "movie",
+        "name": "Mystery Movies (Top Rated From 1980 to Today)",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1831,
+          "author": "hdlists",
+          "url": "https://mdblist.com/lists/hdlists/latest-hd-mystery-movies-top-rated-from-1980-to-today",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.6614",
+        "type": "series",
+        "name": "Mystery TV Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 837,
+          "author": "MaxtronTV",
+          "url": "https://mdblist.com/lists/MaxtronTV/mystery-tv-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.3995",
+        "type": "movie",
+        "name": "Psychological Thrillers",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 99,
+          "author": "rizreflects",
+          "url": "https://mdblist.com/lists/rizreflects/psychological-thrillers",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.6631",
+        "type": "movie",
+        "name": "Biography Movies",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 647,
+          "author": "MaxtronTV",
+          "url": "https://mdblist.com/lists/MaxtronTV/biography-movies",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.6600",
+        "type": "series",
+        "name": "Biography TV Shows",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 378,
+          "author": "MaxtronTV",
+          "url": "https://mdblist.com/lists/MaxtronTV/biography-tv-shows",
+          "mediatype": "show"
+        }
+      },
+      {
+        "id": "mdblist.8043",
+        "type": "movie",
+        "name": "History & War",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 511,
+          "author": "adamosborne01",
+          "url": "https://mdblist.com/lists/adamosborne01/history-war",
+          "mediatype": "movie"
+        }
+      },
+      {
+        "id": "mdblist.5347",
+        "type": "movie",
+        "name": "independent-film",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 596,
+          "author": "sheckpez",
+          "url": "https://mdblist.com/lists/sheckpez/independent-film",
+          "mediatype": "movie"
+        }
+      }
+    ],
+    "search": {
+      "enabled": true,
+      "ai_enabled": false,
+      "ai_provider": "gemini",
+      "ai_model": "gemini-2.5-flash-lite",
+      "providers": {
+        "movie": "tmdb.search",
+        "series": "tvdb.search",
+        "anime_movie": "mal.search.movie",
+        "anime_series": "mal.search.series",
+        "people_search_movie": "tmdb.people.search",
+        "people_search_series": "tmdb.people.search"
+      },
+      "engineEnabled": {
+        "tmdb.search": true,
+        "tvdb.search": true,
+        "tvdb.collections.search": false,
+        "tvmaze.search": true,
+        "trakt.search": true,
+        "mdblist.search": true,
+        "people_search_movie": false,
+        "people_search_series": false,
+        "mal.search.movie": true,
+        "mal.search.series": true
+      },
+      "searchNames": {},
+      "searchOrder": [
+        "movie",
+        "series",
+        "tvdb.collections.search",
+        "gemini.search",
+        "anime_series",
+        "anime_movie",
+        "people_search_movie",
+        "people_search_series"
+      ]
+    },
+    "streaming": [],
+    "customPosterUrlPattern": "",
+    "customBackgroundUrlPattern": "",
+    "customLogoUrlPattern": "",
+    "lastModified": 1777248144494,
+    "configVersion": 1777248144495,
+    "configHash": "927e50a1d435da22"
+  },
+  "metadata": {
+    "apiKeysExcluded": true,
+    "totalCatalogs": 275,
+    "enabledCatalogs": 178
+  }
+}

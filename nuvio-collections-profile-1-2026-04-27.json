@@ -1,0 +1,2878 @@
+[
+  {
+    "id": "collection-769ee74d",
+    "title": "Ahora en Nuvio",
+    "folders": [
+      {
+        "id": "folder-80a7f741",
+        "title": "Recomendado para vos",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.recommendations.movies"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.recommendations.shows"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498447954300633240/5C43D44E-0229-4A75-833F-91BB1C4A7A52.png?ex=69f131e8&is=69efe068&hm=a98faf6509047768d351ce814a6f18949d71edacb9029432398575357551faaa&=&format=webp&quality=lossless&width=1249&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498447954300633240/5C43D44E-0229-4A75-833F-91BB1C4A7A52.png?ex=69f131e8&is=69efe068&hm=a98faf6509047768d351ce814a6f18949d71edacb9029432398575357551faaa&=&format=webp&quality=lossless&width=1249&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498447954300633240/5C43D44E-0229-4A75-833F-91BB1C4A7A52.png?ex=69f131e8&is=69efe068&hm=a98faf6509047768d351ce814a6f18949d71edacb9029432398575357551faaa&=&format=webp&quality=lossless&width=1249&height=703",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.recommendations.movies"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.recommendations.shows"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498447954300633240/5C43D44E-0229-4A75-833F-91BB1C4A7A52.png?ex=69f131e8&is=69efe068&hm=a98faf6509047768d351ce814a6f18949d71edacb9029432398575357551faaa&=&format=webp&quality=lossless&width=1249&height=703"
+      },
+      {
+        "id": "folder-2530c049",
+        "title": "Lo ultimo",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86934"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2194"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498448842121675036/4563FC95-18F2-4D8C-BCAB-DDF641BC63D6.png?ex=69f132bb&is=69efe13b&hm=51551fd2c0b7eedd0b109a13188c0235b271d2e0b035771580939fbca2d2bd7d&=&format=webp&quality=lossless&width=1249&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498448842121675036/4563FC95-18F2-4D8C-BCAB-DDF641BC63D6.png?ex=69f132bb&is=69efe13b&hm=51551fd2c0b7eedd0b109a13188c0235b271d2e0b035771580939fbca2d2bd7d&=&format=webp&quality=lossless&width=1249&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498448842121675036/4563FC95-18F2-4D8C-BCAB-DDF641BC63D6.png?ex=69f132bb&is=69efe13b&hm=51551fd2c0b7eedd0b109a13188c0235b271d2e0b035771580939fbca2d2bd7d&=&format=webp&quality=lossless&width=1249&height=703",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86934"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2194"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498448842121675036/4563FC95-18F2-4D8C-BCAB-DDF641BC63D6.png?ex=69f132bb&is=69efe13b&hm=51551fd2c0b7eedd0b109a13188c0235b271d2e0b035771580939fbca2d2bd7d&=&format=webp&quality=lossless&width=1249&height=703"
+      },
+      {
+        "id": "folder-151a6bec",
+        "title": "Tendencias",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.14"
+          },
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.4834057"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449472672366662/336C3A20-4DE1-4829-B03F-EE3895721346.png?ex=69f13352&is=69efe1d2&hm=8d6d412cc013b6e125d78fe31fdd44e7bbcdc09b3f131ac1136720f6598e5712&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449472672366662/336C3A20-4DE1-4829-B03F-EE3895721346.png?ex=69f13352&is=69efe1d2&hm=8d6d412cc013b6e125d78fe31fdd44e7bbcdc09b3f131ac1136720f6598e5712&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449472672366662/336C3A20-4DE1-4829-B03F-EE3895721346.png?ex=69f13352&is=69efe1d2&hm=8d6d412cc013b6e125d78fe31fdd44e7bbcdc09b3f131ac1136720f6598e5712&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.14"
+          },
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.4834057"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449472672366662/336C3A20-4DE1-4829-B03F-EE3895721346.png?ex=69f13352&is=69efe1d2&hm=8d6d412cc013b6e125d78fe31fdd44e7bbcdc09b3f131ac1136720f6598e5712&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-1271217a",
+        "title": "Lo  mejor valorado",
+        "sources": [
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.2142753"
+          },
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.2143363"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449718269972501/A288477B-B40C-44F4-86B2-B8C23332D7AC.png?ex=69f1338c&is=69efe20c&hm=6e4a7a33b169a1e9fca4d0ce3a808e56ec06d90f2da92dd12e71c6b43be4562f&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449718269972501/A288477B-B40C-44F4-86B2-B8C23332D7AC.png?ex=69f1338c&is=69efe20c&hm=6e4a7a33b169a1e9fca4d0ce3a808e56ec06d90f2da92dd12e71c6b43be4562f&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449718269972501/A288477B-B40C-44F4-86B2-B8C23332D7AC.png?ex=69f1338c&is=69efe20c&hm=6e4a7a33b169a1e9fca4d0ce3a808e56ec06d90f2da92dd12e71c6b43be4562f&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.2142753"
+          },
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.2143363"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498449718269972501/A288477B-B40C-44F4-86B2-B8C23332D7AC.png?ex=69f1338c&is=69efe20c&hm=6e4a7a33b169a1e9fca4d0ce3a808e56ec06d90f2da92dd12e71c6b43be4562f&=&format=webp&quality=lossless&width=688&height=388"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-91e309bf",
+    "title": "Plataformas de Streaming",
+    "folders": [
+      {
+        "id": "folder-0516a7de",
+        "title": "Netflix",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3093"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3082"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86628"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86620"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://i.redd.it/zqxvjw9tmwwg1.gif",
+        "titleLogoUrl": "https://wallpaperaccess.com/full/2772922.png",
+        "coverImageUrl": "https://wallpaperaccess.com/full/2772922.png",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3093"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3082"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86628"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86620"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://wallpaperaccess.com/full/2772922.png"
+      },
+      {
+        "id": "folder-e813e067",
+        "title": "Amazon Prime Video",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3094"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3088"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.70661"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.70654"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media1.tenor.com/m/T7L_NCdPIvAAAAAC/prime-video.gif",
+        "titleLogoUrl": "https://i.vimeocdn.com/video/1590426600-b43c27725781caa7572d1f17045a2020b1ae8fe443c33a0f4536aa70fdb5fd2c-d?f=webp",
+        "coverImageUrl": "https://i.vimeocdn.com/video/1590426600-b43c27725781caa7572d1f17045a2020b1ae8fe443c33a0f4536aa70fdb5fd2c-d?f=webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3094"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3088"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.70661"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.70654"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://i.vimeocdn.com/video/1590426600-b43c27725781caa7572d1f17045a2020b1ae8fe443c33a0f4536aa70fdb5fd2c-d?f=webp"
+      },
+      {
+        "id": "folder-b26b5ce8",
+        "title": "HBO MAX",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.4195"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3086"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89392"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89310"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media1.tenor.com/m/7xmvr-fKGLMAAAAd/hbo-max-warner-bros-pictures.gif",
+        "titleLogoUrl": "https://kchcomunicacion.com/wp-content/uploads/2026/02/HBO-Max-endurece-sus-reglas-y-pone-fin-a-las-cuent.jpg",
+        "coverImageUrl": "https://kchcomunicacion.com/wp-content/uploads/2026/02/HBO-Max-endurece-sus-reglas-y-pone-fin-a-las-cuent.jpg",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.4195"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3086"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89392"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89310"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://kchcomunicacion.com/wp-content/uploads/2026/02/HBO-Max-endurece-sus-reglas-y-pone-fin-a-las-cuent.jpg"
+      },
+      {
+        "id": "folder-dbbb084a",
+        "title": "Apple TV+",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.88317"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.88319"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86626"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86625"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media1.tenor.com/m/1FiEEnGTgUcAAAAC/apple-appletv.gif",
+        "titleLogoUrl": "https://www.apple.com/v/apple-tv/c/images/meta/apple-tv__ft1nltyknfmi_og.png",
+        "coverImageUrl": "https://www.apple.com/v/apple-tv/c/images/meta/apple-tv__ft1nltyknfmi_og.png",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.88317"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.88319"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86626"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86625"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://www.apple.com/v/apple-tv/c/images/meta/apple-tv__ft1nltyknfmi_og.png"
+      },
+      {
+        "id": "folder-00fb2e4e",
+        "title": "Disney+",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3095"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3090"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.47292"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media1.tenor.com/m/29qm4Hg4NFwAAAAC/disney-plus-pixar.gif",
+        "titleLogoUrl": "https://www.infobae.com/resizer/v2/5EGT4P4UKRGAZPDR52FKJJW4YU.png?auth=3f125fa705ecf609ace87748760c3db6cf4bd6675e527fc2ad236efb50c5c6d2&smart=true&width=1200&height=675&quality=85",
+        "coverImageUrl": "https://www.infobae.com/resizer/v2/5EGT4P4UKRGAZPDR52FKJJW4YU.png?auth=3f125fa705ecf609ace87748760c3db6cf4bd6675e527fc2ad236efb50c5c6d2&smart=true&width=1200&height=675&quality=85",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3095"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3090"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.47292"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://www.infobae.com/resizer/v2/5EGT4P4UKRGAZPDR52FKJJW4YU.png?auth=3f125fa705ecf609ace87748760c3db6cf4bd6675e527fc2ad236efb50c5c6d2&smart=true&width=1200&height=675&quality=85"
+      },
+      {
+        "id": "folder-f1637f34",
+        "title": "Paramount +",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.8863"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.84238"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89366"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89374"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media1.tenor.com/m/5kb_E-h0LmYAAAAd/paramount-plus-paramount-global.gif",
+        "titleLogoUrl": "https://storage.ghost.io/c/af/ca/afcaa655-46e2-45b8-889a-2881de5cce69/content/images/2024/07/Screenshot-2024-07-15-at-9.20.41-AM-1.png",
+        "coverImageUrl": "https://storage.ghost.io/c/af/ca/afcaa655-46e2-45b8-889a-2881de5cce69/content/images/2024/07/Screenshot-2024-07-15-at-9.20.41-AM-1.png",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.8863"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.84238"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89366"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89374"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://storage.ghost.io/c/af/ca/afcaa655-46e2-45b8-889a-2881de5cce69/content/images/2024/07/Screenshot-2024-07-15-at-9.20.41-AM-1.png"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": "https://aiometadata.viren070.me/stremio/cef1d1bf-b250-4691-8fde-bb13e5f47a57/manifest.json",
+    "focusGlowEnabled": true
+  },
+  {
+    "id": "collection-cf795284",
+    "title": "Generos",
+    "folders": [
+      {
+        "id": "folder-ea236dfb",
+        "title": "Accion",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2407"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91213"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453651033817148/9DD8C6B6-534C-4769-A9BE-F2C9D6211A52.png?ex=69f13736&is=69efe5b6&hm=280c09ecd9446f245f2511cfe1890a205601ff23326f5441eab15a6e23359356&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453651033817148/9DD8C6B6-534C-4769-A9BE-F2C9D6211A52.png?ex=69f13736&is=69efe5b6&hm=280c09ecd9446f245f2511cfe1890a205601ff23326f5441eab15a6e23359356&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453651033817148/9DD8C6B6-534C-4769-A9BE-F2C9D6211A52.png?ex=69f13736&is=69efe5b6&hm=280c09ecd9446f245f2511cfe1890a205601ff23326f5441eab15a6e23359356&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2407"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91213"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453651033817148/9DD8C6B6-534C-4769-A9BE-F2C9D6211A52.png?ex=69f13736&is=69efe5b6&hm=280c09ecd9446f245f2511cfe1890a205601ff23326f5441eab15a6e23359356&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-eb65e806",
+        "title": "Drama",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2408"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3123"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453908937244722/FB6E896A-A7A5-4E47-8177-FB53BA37DE06.png?ex=69f13773&is=69efe5f3&hm=a76bd8bf704504917b16fd1e5cdd2c10b1c48d97023dd694491e15a35ae398ad&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453908937244722/FB6E896A-A7A5-4E47-8177-FB53BA37DE06.png?ex=69f13773&is=69efe5f3&hm=a76bd8bf704504917b16fd1e5cdd2c10b1c48d97023dd694491e15a35ae398ad&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453908937244722/FB6E896A-A7A5-4E47-8177-FB53BA37DE06.png?ex=69f13773&is=69efe5f3&hm=a76bd8bf704504917b16fd1e5cdd2c10b1c48d97023dd694491e15a35ae398ad&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2408"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3123"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498453908937244722/FB6E896A-A7A5-4E47-8177-FB53BA37DE06.png?ex=69f13773&is=69efe5f3&hm=a76bd8bf704504917b16fd1e5cdd2c10b1c48d97023dd694491e15a35ae398ad&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-f20ecfce",
+        "title": "Comedia",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2195"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3122"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498454507468882050/F6EB712D-AA89-48D4-947D-7E3B3D700049.png?ex=69f13802&is=69efe682&hm=56f40fd0f0c4614a4e89c926072e631890069395e1f9b41accf8816e536dada6&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498454507468882050/F6EB712D-AA89-48D4-947D-7E3B3D700049.png?ex=69f13802&is=69efe682&hm=56f40fd0f0c4614a4e89c926072e631890069395e1f9b41accf8816e536dada6&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498454507468882050/F6EB712D-AA89-48D4-947D-7E3B3D700049.png?ex=69f13802&is=69efe682&hm=56f40fd0f0c4614a4e89c926072e631890069395e1f9b41accf8816e536dada6&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2195"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3122"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498454507468882050/F6EB712D-AA89-48D4-947D-7E3B3D700049.png?ex=69f13802&is=69efe682&hm=56f40fd0f0c4614a4e89c926072e631890069395e1f9b41accf8816e536dada6&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-f593859d",
+        "title": "Thriller",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91893"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91894"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456194224885820/A6018641-CF70-46AF-BD41-E9B4F833B545.png?ex=69f13994&is=69efe814&hm=c9c2a590188e0d4c5eb95b224f87b38b707b44a690153bc815ae0f7979b76d54&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456194224885820/A6018641-CF70-46AF-BD41-E9B4F833B545.png?ex=69f13994&is=69efe814&hm=c9c2a590188e0d4c5eb95b224f87b38b707b44a690153bc815ae0f7979b76d54&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456194224885820/A6018641-CF70-46AF-BD41-E9B4F833B545.png?ex=69f13994&is=69efe814&hm=c9c2a590188e0d4c5eb95b224f87b38b707b44a690153bc815ae0f7979b76d54&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91893"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91894"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456194224885820/A6018641-CF70-46AF-BD41-E9B4F833B545.png?ex=69f13994&is=69efe814&hm=c9c2a590188e0d4c5eb95b224f87b38b707b44a690153bc815ae0f7979b76d54&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-27daa96d",
+        "title": "Terror",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2410"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3124"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456691455426714/859E3C32-C6F3-4700-9588-46F9DA64295E.png?ex=69f13a0b&is=69efe88b&hm=40d3153ffa784ae29b2c5a0c407bebb2191c27003b78e9c82cbb14c38d4db8b2&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456691455426714/859E3C32-C6F3-4700-9588-46F9DA64295E.png?ex=69f13a0b&is=69efe88b&hm=40d3153ffa784ae29b2c5a0c407bebb2191c27003b78e9c82cbb14c38d4db8b2&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456691455426714/859E3C32-C6F3-4700-9588-46F9DA64295E.png?ex=69f13a0b&is=69efe88b&hm=40d3153ffa784ae29b2c5a0c407bebb2191c27003b78e9c82cbb14c38d4db8b2&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2410"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3124"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456691455426714/859E3C32-C6F3-4700-9588-46F9DA64295E.png?ex=69f13a0b&is=69efe88b&hm=40d3153ffa784ae29b2c5a0c407bebb2191c27003b78e9c82cbb14c38d4db8b2&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-0de37c42",
+        "title": "Fantasia / Sci-Fi",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2412"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3125"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456980048842928/4B8EB266-5766-4274-B09A-746C37E2CDC5.png?ex=69f13a50&is=69efe8d0&hm=467bd937cbb95aada813743586db09b1dc8ff86f9d8ddee07a252d95e7d38fae&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456980048842928/4B8EB266-5766-4274-B09A-746C37E2CDC5.png?ex=69f13a50&is=69efe8d0&hm=467bd937cbb95aada813743586db09b1dc8ff86f9d8ddee07a252d95e7d38fae&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456980048842928/4B8EB266-5766-4274-B09A-746C37E2CDC5.png?ex=69f13a50&is=69efe8d0&hm=467bd937cbb95aada813743586db09b1dc8ff86f9d8ddee07a252d95e7d38fae&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2412"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3125"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498456980048842928/4B8EB266-5766-4274-B09A-746C37E2CDC5.png?ex=69f13a50&is=69efe8d0&hm=467bd937cbb95aada813743586db09b1dc8ff86f9d8ddee07a252d95e7d38fae&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-7b07b4c0",
+        "title": "Romance",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128262"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128265"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457456185970688/C06AC657-F3FF-40FC-AC76-E952CA832067.png?ex=69f13ac1&is=69efe941&hm=c992f468cde9dc38da17ba70e2da43e9a46289d84a67e70c65ca7116a73f9445&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457456185970688/C06AC657-F3FF-40FC-AC76-E952CA832067.png?ex=69f13ac1&is=69efe941&hm=c992f468cde9dc38da17ba70e2da43e9a46289d84a67e70c65ca7116a73f9445&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457456185970688/C06AC657-F3FF-40FC-AC76-E952CA832067.png?ex=69f13ac1&is=69efe941&hm=c992f468cde9dc38da17ba70e2da43e9a46289d84a67e70c65ca7116a73f9445&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128262"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128265"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457456185970688/C06AC657-F3FF-40FC-AC76-E952CA832067.png?ex=69f13ac1&is=69efe941&hm=c992f468cde9dc38da17ba70e2da43e9a46289d84a67e70c65ca7116a73f9445&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-abda4cc0",
+        "title": "Animacion",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.121922"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.121921"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457905148465283/0CE6BCA0-4BD4-4039-AE83-6BD79C4AF42F.png?ex=69f13b2c&is=69efe9ac&hm=5d1ff11f5d90c75b2f8b0e9abe3d0954e0b9b8058e28fd1a1983db7a6e4fb7ac&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457905148465283/0CE6BCA0-4BD4-4039-AE83-6BD79C4AF42F.png?ex=69f13b2c&is=69efe9ac&hm=5d1ff11f5d90c75b2f8b0e9abe3d0954e0b9b8058e28fd1a1983db7a6e4fb7ac&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457905148465283/0CE6BCA0-4BD4-4039-AE83-6BD79C4AF42F.png?ex=69f13b2c&is=69efe9ac&hm=5d1ff11f5d90c75b2f8b0e9abe3d0954e0b9b8058e28fd1a1983db7a6e4fb7ac&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.121922"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.121921"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498457905148465283/0CE6BCA0-4BD4-4039-AE83-6BD79C4AF42F.png?ex=69f13b2c&is=69efe9ac&hm=5d1ff11f5d90c75b2f8b0e9abe3d0954e0b9b8058e28fd1a1983db7a6e4fb7ac&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-aa639a0c",
+        "title": "Documentales",
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.6552"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498458191217037504/F5B296A3-2176-4C21-8626-398C20ECCEE7.png?ex=69f13b70&is=69efe9f0&hm=658ba5b201f35134c1cfe9bd03a25510e14a76d7af927bff4f9e111a85a15625&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498458191217037504/F5B296A3-2176-4C21-8626-398C20ECCEE7.png?ex=69f13b70&is=69efe9f0&hm=658ba5b201f35134c1cfe9bd03a25510e14a76d7af927bff4f9e111a85a15625&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498458191217037504/F5B296A3-2176-4C21-8626-398C20ECCEE7.png?ex=69f13b70&is=69efe9f0&hm=658ba5b201f35134c1cfe9bd03a25510e14a76d7af927bff4f9e111a85a15625&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.6552"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498458191217037504/F5B296A3-2176-4C21-8626-398C20ECCEE7.png?ex=69f13b70&is=69efe9f0&hm=658ba5b201f35134c1cfe9bd03a25510e14a76d7af927bff4f9e111a85a15625&=&format=webp&quality=lossless&width=555&height=833"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-63767c49",
+    "title": "Franquicias",
+    "folders": [
+      {
+        "id": "folder-e0318d08",
+        "title": "Universo Marvel",
+        "sources": [
+          {
+            "type": "Peliculas de MARVEL",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.1248149.movies"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498147811362083069/Your_paragraph_text_5.png?ex=69f01a60&is=69eec8e0&hm=0bdaca455a7a9d9908b06d850cf3a2c1ed390ad0510358cdbca1c14a7565b36f&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498147811362083069/Your_paragraph_text_5.png?ex=69f01a60&is=69eec8e0&hm=0bdaca455a7a9d9908b06d850cf3a2c1ed390ad0510358cdbca1c14a7565b36f&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498147811362083069/Your_paragraph_text_5.png?ex=69f01a60&is=69eec8e0&hm=0bdaca455a7a9d9908b06d850cf3a2c1ed390ad0510358cdbca1c14a7565b36f&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Peliculas de MARVEL",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.1248149.movies"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498147811362083069/Your_paragraph_text_5.png?ex=69f01a60&is=69eec8e0&hm=0bdaca455a7a9d9908b06d850cf3a2c1ed390ad0510358cdbca1c14a7565b36f&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-a4a9cdab",
+        "title": "Universo DC",
+        "sources": [
+          {
+            "type": "Peliculas de DC",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.9429560"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498148985041326181/5E81A6E6-7295-4D84-A6F5-84C884155049.png?ex=69f01b78&is=69eec9f8&hm=cd99c07a5f5e2672bf7ca316ee1461330322ce1b593b193301026dfba1bd0ed0&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498148985041326181/5E81A6E6-7295-4D84-A6F5-84C884155049.png?ex=69f01b78&is=69eec9f8&hm=cd99c07a5f5e2672bf7ca316ee1461330322ce1b593b193301026dfba1bd0ed0&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498148985041326181/5E81A6E6-7295-4D84-A6F5-84C884155049.png?ex=69f01b78&is=69eec9f8&hm=cd99c07a5f5e2672bf7ca316ee1461330322ce1b593b193301026dfba1bd0ed0&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Peliculas de DC",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.9429560"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498148985041326181/5E81A6E6-7295-4D84-A6F5-84C884155049.png?ex=69f01b78&is=69eec9f8&hm=cd99c07a5f5e2672bf7ca316ee1461330322ce1b593b193301026dfba1bd0ed0&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-707e89f7",
+        "title": "Universo SDLA Y HObbit",
+        "sources": [
+          {
+            "type": "Peliculas de SDLA y Hobbit",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.94304"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498150907257294908/27567A15-F436-4006-9079-CD564FCDEA2E.png?ex=69f01d42&is=69eecbc2&hm=3904883780b47487cfe02866805497851e9d9c93588d65ccf3619e446ec4b4e1&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498150907257294908/27567A15-F436-4006-9079-CD564FCDEA2E.png?ex=69f01d42&is=69eecbc2&hm=3904883780b47487cfe02866805497851e9d9c93588d65ccf3619e446ec4b4e1&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498150907257294908/27567A15-F436-4006-9079-CD564FCDEA2E.png?ex=69f01d42&is=69eecbc2&hm=3904883780b47487cfe02866805497851e9d9c93588d65ccf3619e446ec4b4e1&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Peliculas de SDLA y Hobbit",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.94304"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498150907257294908/27567A15-F436-4006-9079-CD564FCDEA2E.png?ex=69f01d42&is=69eecbc2&hm=3904883780b47487cfe02866805497851e9d9c93588d65ccf3619e446ec4b4e1&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-7db1bcda",
+        "title": "Avatar",
+        "sources": [
+          {
+            "type": "Peliculas de Avatar",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.29466"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498151870148116594/9A8D6E87-52B6-4D7A-A60C-11801B695E26.png?ex=69f01e28&is=69eecca8&hm=4573e540f6c99570e53fd53fb1ae2b77d58f26dc975a1b82d667370c3843a29c&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498151870148116594/9A8D6E87-52B6-4D7A-A60C-11801B695E26.png?ex=69f01e28&is=69eecca8&hm=4573e540f6c99570e53fd53fb1ae2b77d58f26dc975a1b82d667370c3843a29c&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498151870148116594/9A8D6E87-52B6-4D7A-A60C-11801B695E26.png?ex=69f01e28&is=69eecca8&hm=4573e540f6c99570e53fd53fb1ae2b77d58f26dc975a1b82d667370c3843a29c&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Peliculas de Avatar",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.29466"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498151870148116594/9A8D6E87-52B6-4D7A-A60C-11801B695E26.png?ex=69f01e28&is=69eecca8&hm=4573e540f6c99570e53fd53fb1ae2b77d58f26dc975a1b82d667370c3843a29c&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-2d98b45a",
+        "title": "The Matrix",
+        "sources": [
+          {
+            "type": "Peliculas de The Matrix",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.125142"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153428000706722/9FE27719-E8B8-410E-BB58-C408E6099746.png?ex=69f01f9b&is=69eece1b&hm=e323e0d767b0d59bab11910dc8608ced4df4137de8c8eab51e19c3d9328a3cd7&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153428000706722/9FE27719-E8B8-410E-BB58-C408E6099746.png?ex=69f01f9b&is=69eece1b&hm=e323e0d767b0d59bab11910dc8608ced4df4137de8c8eab51e19c3d9328a3cd7&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153428000706722/9FE27719-E8B8-410E-BB58-C408E6099746.png?ex=69f01f9b&is=69eece1b&hm=e323e0d767b0d59bab11910dc8608ced4df4137de8c8eab51e19c3d9328a3cd7&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Peliculas de The Matrix",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.125142"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153428000706722/9FE27719-E8B8-410E-BB58-C408E6099746.png?ex=69f01f9b&is=69eece1b&hm=e323e0d767b0d59bab11910dc8608ced4df4137de8c8eab51e19c3d9328a3cd7&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-55bf0901",
+        "title": "007",
+        "sources": [
+          {
+            "type": "Peliculas de 007:James Bond",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.162090"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153997079679077/F15945FB-4811-4F3A-9D01-0EA05F7436B4.png?ex=69f02023&is=69eecea3&hm=f32a9f66733f658efaf4fe91c46112b79c8d65b502838c30799b18b627bf8ec2&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153997079679077/F15945FB-4811-4F3A-9D01-0EA05F7436B4.png?ex=69f02023&is=69eecea3&hm=f32a9f66733f658efaf4fe91c46112b79c8d65b502838c30799b18b627bf8ec2&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153997079679077/F15945FB-4811-4F3A-9D01-0EA05F7436B4.png?ex=69f02023&is=69eecea3&hm=f32a9f66733f658efaf4fe91c46112b79c8d65b502838c30799b18b627bf8ec2&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Peliculas de 007:James Bond",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.162090"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498153997079679077/F15945FB-4811-4F3A-9D01-0EA05F7436B4.png?ex=69f02023&is=69eecea3&hm=f32a9f66733f658efaf4fe91c46112b79c8d65b502838c30799b18b627bf8ec2&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-dcff5a6d",
+        "title": "Rapidos y Furiosos",
+        "sources": [
+          {
+            "type": "Peliculas de Fast & Furious",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.106406"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498154362705412116/600E924B-90B6-4E1D-AD09-23B6D37A91CD.png?ex=69f0207a&is=69eecefa&hm=1ca710b82ac78c281278a92876e3ec137468fda8c7ee668e5bab32bb30397f69&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498154362705412116/600E924B-90B6-4E1D-AD09-23B6D37A91CD.png?ex=69f0207a&is=69eecefa&hm=1ca710b82ac78c281278a92876e3ec137468fda8c7ee668e5bab32bb30397f69&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498154362705412116/600E924B-90B6-4E1D-AD09-23B6D37A91CD.png?ex=69f0207a&is=69eecefa&hm=1ca710b82ac78c281278a92876e3ec137468fda8c7ee668e5bab32bb30397f69&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Peliculas de Fast & Furious",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.106406"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498154362705412116/600E924B-90B6-4E1D-AD09-23B6D37A91CD.png?ex=69f0207a&is=69eecefa&hm=1ca710b82ac78c281278a92876e3ec137468fda8c7ee668e5bab32bb30397f69&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-aac597f1",
+        "title": "Jurassic Park",
+        "sources": [
+          {
+            "type": "Peliculas de Jurassic Park",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.102982"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498155439056093284/2774DC96-780B-4804-9F8E-8DF09AA369E0.png?ex=69f0217b&is=69eecffb&hm=4f188db7d19ae75418f0250c2492af30d74773f7f6db5bc3ba57d2faab481921&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498155439056093284/2774DC96-780B-4804-9F8E-8DF09AA369E0.png?ex=69f0217b&is=69eecffb&hm=4f188db7d19ae75418f0250c2492af30d74773f7f6db5bc3ba57d2faab481921&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498155439056093284/2774DC96-780B-4804-9F8E-8DF09AA369E0.png?ex=69f0217b&is=69eecffb&hm=4f188db7d19ae75418f0250c2492af30d74773f7f6db5bc3ba57d2faab481921&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Peliculas de Jurassic Park",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.102982"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498155439056093284/2774DC96-780B-4804-9F8E-8DF09AA369E0.png?ex=69f0217b&is=69eecffb&hm=4f188db7d19ae75418f0250c2492af30d74773f7f6db5bc3ba57d2faab481921&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-e4f94324",
+        "title": "Indiana Jones",
+        "sources": [
+          {
+            "type": "Peliculas de Indiana Jones",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.20714"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498157152538329108/Your_paragraph_text_6.png?ex=69f02313&is=69eed193&hm=038544f559900f65a38086a149f824ff7322e2b9fbdf5ccddcdb00919fae7329&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498157152538329108/Your_paragraph_text_6.png?ex=69f02313&is=69eed193&hm=038544f559900f65a38086a149f824ff7322e2b9fbdf5ccddcdb00919fae7329&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498157152538329108/Your_paragraph_text_6.png?ex=69f02313&is=69eed193&hm=038544f559900f65a38086a149f824ff7322e2b9fbdf5ccddcdb00919fae7329&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Peliculas de Indiana Jones",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.20714"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498157152538329108/Your_paragraph_text_6.png?ex=69f02313&is=69eed193&hm=038544f559900f65a38086a149f824ff7322e2b9fbdf5ccddcdb00919fae7329&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-435ff355",
+        "title": "Piratas del Caribe",
+        "sources": [
+          {
+            "type": "Peliculas de Pirates of the Caribbean",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.82145"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498159598111297717/Your_paragraph_text_7.png?ex=69f0255a&is=69eed3da&hm=056d917af1d76de20bffe3b379d37c97ca794e41af754c399251de55dca1cd21&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498159598111297717/Your_paragraph_text_7.png?ex=69f0255a&is=69eed3da&hm=056d917af1d76de20bffe3b379d37c97ca794e41af754c399251de55dca1cd21&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498159598111297717/Your_paragraph_text_7.png?ex=69f0255a&is=69eed3da&hm=056d917af1d76de20bffe3b379d37c97ca794e41af754c399251de55dca1cd21&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Peliculas de Pirates of the Caribbean",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.82145"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498159598111297717/Your_paragraph_text_7.png?ex=69f0255a&is=69eed3da&hm=056d917af1d76de20bffe3b379d37c97ca794e41af754c399251de55dca1cd21&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-7baa5d0e",
+        "title": "El Planeta De Los Simios",
+        "sources": [
+          {
+            "type": "Peliculas de Planet of the Apes",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.125136"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498160071711002785/Your_paragraph_text_8.png?ex=69f025cb&is=69eed44b&hm=247c1ce6b46ff72db4a620c63e0ef6c4f1a2195a001dff36a6ad4809acf36234&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498160071711002785/Your_paragraph_text_8.png?ex=69f025cb&is=69eed44b&hm=247c1ce6b46ff72db4a620c63e0ef6c4f1a2195a001dff36a6ad4809acf36234&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498160071711002785/Your_paragraph_text_8.png?ex=69f025cb&is=69eed44b&hm=247c1ce6b46ff72db4a620c63e0ef6c4f1a2195a001dff36a6ad4809acf36234&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Peliculas de Planet of the Apes",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.125136"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498160071711002785/Your_paragraph_text_8.png?ex=69f025cb&is=69eed44b&hm=247c1ce6b46ff72db4a620c63e0ef6c4f1a2195a001dff36a6ad4809acf36234&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-45efb9ea",
+        "title": "El Conjuro",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.85225"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498162151393591296/Your_paragraph_text_9.png?ex=69f027bb&is=69eed63b&hm=8c2b17c38d2d58f7bb832597dee6df591b0488d001fff3566d0a859abe77e689&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498162151393591296/Your_paragraph_text_9.png?ex=69f027bb&is=69eed63b&hm=8c2b17c38d2d58f7bb832597dee6df591b0488d001fff3566d0a859abe77e689&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498162151393591296/Your_paragraph_text_9.png?ex=69f027bb&is=69eed63b&hm=8c2b17c38d2d58f7bb832597dee6df591b0488d001fff3566d0a859abe77e689&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.85225"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498162151393591296/Your_paragraph_text_9.png?ex=69f027bb&is=69eed63b&hm=8c2b17c38d2d58f7bb832597dee6df591b0488d001fff3566d0a859abe77e689&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-ed669df1",
+        "title": "Halloween",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.163125"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498164232380743802/Your_paragraph_text_10.png?ex=69f029ab&is=69eed82b&hm=ef7bdb526560cd30f15436b7fc9fb0d145e059a98e4fee91551a27ff100af5cf&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498164232380743802/Your_paragraph_text_10.png?ex=69f029ab&is=69eed82b&hm=ef7bdb526560cd30f15436b7fc9fb0d145e059a98e4fee91551a27ff100af5cf&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498164232380743802/Your_paragraph_text_10.png?ex=69f029ab&is=69eed82b&hm=ef7bdb526560cd30f15436b7fc9fb0d145e059a98e4fee91551a27ff100af5cf&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.163125"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498164232380743802/Your_paragraph_text_10.png?ex=69f029ab&is=69eed82b&hm=ef7bdb526560cd30f15436b7fc9fb0d145e059a98e4fee91551a27ff100af5cf&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-defd128a",
+        "title": "Viernes 13",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.59789"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167445041582122/6EE824DC-AA01-4665-9CEF-3680AD217107.png?ex=69f02ca9&is=69eedb29&hm=b15d58282fe745af8f88b2e43e0636add461d5e63c0c6dfb5c9b9f5897fe555d&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167445041582122/6EE824DC-AA01-4665-9CEF-3680AD217107.png?ex=69f02ca9&is=69eedb29&hm=b15d58282fe745af8f88b2e43e0636add461d5e63c0c6dfb5c9b9f5897fe555d&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167445041582122/6EE824DC-AA01-4665-9CEF-3680AD217107.png?ex=69f02ca9&is=69eedb29&hm=b15d58282fe745af8f88b2e43e0636add461d5e63c0c6dfb5c9b9f5897fe555d&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.59789"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167445041582122/6EE824DC-AA01-4665-9CEF-3680AD217107.png?ex=69f02ca9&is=69eedb29&hm=b15d58282fe745af8f88b2e43e0636add461d5e63c0c6dfb5c9b9f5897fe555d&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-ef3e668e",
+        "title": "SAW",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.11227"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167948479561738/2B7EC0D6-4D51-4A57-A175-3E736FBD1E53.png?ex=69f02d21&is=69eedba1&hm=5ba13685651cac5d39619afba1922493d665d5e592637321e3b405a47adb932c&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167948479561738/2B7EC0D6-4D51-4A57-A175-3E736FBD1E53.png?ex=69f02d21&is=69eedba1&hm=5ba13685651cac5d39619afba1922493d665d5e592637321e3b405a47adb932c&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167948479561738/2B7EC0D6-4D51-4A57-A175-3E736FBD1E53.png?ex=69f02d21&is=69eedba1&hm=5ba13685651cac5d39619afba1922493d665d5e592637321e3b405a47adb932c&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.11227"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498167948479561738/2B7EC0D6-4D51-4A57-A175-3E736FBD1E53.png?ex=69f02d21&is=69eedba1&hm=5ba13685651cac5d39619afba1922493d665d5e592637321e3b405a47adb932c&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-a2cf3e08",
+        "title": "SCREAM",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.42149"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498168599083356300/07FDF991-6EA5-483A-A2B3-C1AD096E3BFA.png?ex=69f02dbc&is=69eedc3c&hm=a5525948cf50719a62a0e65618f4a2143fdef89ed65ba25ea40f89e73ddf25ba&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498168599083356300/07FDF991-6EA5-483A-A2B3-C1AD096E3BFA.png?ex=69f02dbc&is=69eedc3c&hm=a5525948cf50719a62a0e65618f4a2143fdef89ed65ba25ea40f89e73ddf25ba&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498168599083356300/07FDF991-6EA5-483A-A2B3-C1AD096E3BFA.png?ex=69f02dbc&is=69eedc3c&hm=a5525948cf50719a62a0e65618f4a2143fdef89ed65ba25ea40f89e73ddf25ba&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.42149"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498168599083356300/07FDF991-6EA5-483A-A2B3-C1AD096E3BFA.png?ex=69f02dbc&is=69eedc3c&hm=a5525948cf50719a62a0e65618f4a2143fdef89ed65ba25ea40f89e73ddf25ba&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-f88607d4",
+        "title": "CHUCKY",
+        "sources": [
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.153952"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169087153537074/F7D540D3-3A22-44E8-A37F-15F1E1E7E59A.png?ex=69f02e31&is=69eedcb1&hm=f265a550806435acae867de14d4499c70b7298b0e4179d3eb3ed53baae148e2b&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169087153537074/F7D540D3-3A22-44E8-A37F-15F1E1E7E59A.png?ex=69f02e31&is=69eedcb1&hm=f265a550806435acae867de14d4499c70b7298b0e4179d3eb3ed53baae148e2b&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169087153537074/F7D540D3-3A22-44E8-A37F-15F1E1E7E59A.png?ex=69f02e31&is=69eedcb1&hm=f265a550806435acae867de14d4499c70b7298b0e4179d3eb3ed53baae148e2b&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.153952"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169087153537074/F7D540D3-3A22-44E8-A37F-15F1E1E7E59A.png?ex=69f02e31&is=69eedcb1&hm=f265a550806435acae867de14d4499c70b7298b0e4179d3eb3ed53baae148e2b&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-d61471a7",
+        "title": "SHREK",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.119145"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169970192810035/9715620B-14D9-40FB-93EF-A1F5870F325B.png?ex=69f02f03&is=69eedd83&hm=4bb844a383d276fe7b6dba20a4b6f74517aa38d03f4baba28dbc7f76503fd53c&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169970192810035/9715620B-14D9-40FB-93EF-A1F5870F325B.png?ex=69f02f03&is=69eedd83&hm=4bb844a383d276fe7b6dba20a4b6f74517aa38d03f4baba28dbc7f76503fd53c&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169970192810035/9715620B-14D9-40FB-93EF-A1F5870F325B.png?ex=69f02f03&is=69eedd83&hm=4bb844a383d276fe7b6dba20a4b6f74517aa38d03f4baba28dbc7f76503fd53c&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.119145"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498169970192810035/9715620B-14D9-40FB-93EF-A1F5870F325B.png?ex=69f02f03&is=69eedd83&hm=4bb844a383d276fe7b6dba20a4b6f74517aa38d03f4baba28dbc7f76503fd53c&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-622a9fb1",
+        "title": "Transformers",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498171089665392741/CF743FA6-3382-4196-9CCA-13BF82162D39.png?ex=69f0300e&is=69eede8e&hm=62120f51c59a1ab8a3abf1111c51bb1cec98ecb53919f451370f914452fdee3e&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498171089665392741/CF743FA6-3382-4196-9CCA-13BF82162D39.png?ex=69f0300e&is=69eede8e&hm=62120f51c59a1ab8a3abf1111c51bb1cec98ecb53919f451370f914452fdee3e&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498171089665392741/CF743FA6-3382-4196-9CCA-13BF82162D39.png?ex=69f0300e&is=69eede8e&hm=62120f51c59a1ab8a3abf1111c51bb1cec98ecb53919f451370f914452fdee3e&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498171089665392741/CF743FA6-3382-4196-9CCA-13BF82162D39.png?ex=69f0300e&is=69eede8e&hm=62120f51c59a1ab8a3abf1111c51bb1cec98ecb53919f451370f914452fdee3e&=&format=webp&quality=lossless&width=291&height=438"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-e86f710a",
+    "title": "Actores",
+    "folders": [
+      {
+        "id": "folder-d56c81c2",
+        "title": "Robert De Niro",
+        "sources": [
+          {
+            "type": "Robert De Niro",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.57176"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498364120221614180/Your_paragraph_text_15.png?ex=69f0e3d4&is=69ef9254&hm=7d3ee0973b3f568636599eda5fe4aaf00254650625e316714ac1ed3b5b6cbf56&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498364120221614180/Your_paragraph_text_15.png?ex=69f0e3d4&is=69ef9254&hm=7d3ee0973b3f568636599eda5fe4aaf00254650625e316714ac1ed3b5b6cbf56&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498364120221614180/Your_paragraph_text_15.png?ex=69f0e3d4&is=69ef9254&hm=7d3ee0973b3f568636599eda5fe4aaf00254650625e316714ac1ed3b5b6cbf56&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Robert De Niro",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.57176"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498364120221614180/Your_paragraph_text_15.png?ex=69f0e3d4&is=69ef9254&hm=7d3ee0973b3f568636599eda5fe4aaf00254650625e316714ac1ed3b5b6cbf56&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-f0bc09d5",
+        "title": "Al Pacino",
+        "sources": [
+          {
+            "type": "Al Pacino",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.57177"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498367035208499432/Your_paragraph_text_16.png?ex=69f0e68b&is=69ef950b&hm=ac557eab510ffbf71c85efdc123822280eaa79f19f94c346edeb574e47ed7b9c&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498367035208499432/Your_paragraph_text_16.png?ex=69f0e68b&is=69ef950b&hm=ac557eab510ffbf71c85efdc123822280eaa79f19f94c346edeb574e47ed7b9c&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498367035208499432/Your_paragraph_text_16.png?ex=69f0e68b&is=69ef950b&hm=ac557eab510ffbf71c85efdc123822280eaa79f19f94c346edeb574e47ed7b9c&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Al Pacino",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.57177"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498367035208499432/Your_paragraph_text_16.png?ex=69f0e68b&is=69ef950b&hm=ac557eab510ffbf71c85efdc123822280eaa79f19f94c346edeb574e47ed7b9c&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-99d7249b",
+        "title": "Meryl Streep",
+        "sources": [
+          {
+            "type": "Meryl Streep",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.29067"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498369958768279572/Your_paragraph_text_17.png?ex=69f0e944&is=69ef97c4&hm=d20727a25ee24e824a2859168864cb0736aa00ea43eda303187127d88dd20126&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498369958768279572/Your_paragraph_text_17.png?ex=69f0e944&is=69ef97c4&hm=d20727a25ee24e824a2859168864cb0736aa00ea43eda303187127d88dd20126&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498369958768279572/Your_paragraph_text_17.png?ex=69f0e944&is=69ef97c4&hm=d20727a25ee24e824a2859168864cb0736aa00ea43eda303187127d88dd20126&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Meryl Streep",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.29067"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498369958768279572/Your_paragraph_text_17.png?ex=69f0e944&is=69ef97c4&hm=d20727a25ee24e824a2859168864cb0736aa00ea43eda303187127d88dd20126&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-18142ed7",
+        "title": "Jack Nicholson",
+        "sources": [
+          {
+            "type": "Jack Nicholson",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.57175"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498372923348619375/Your_paragraph_text_18.png?ex=69f0ec07&is=69ef9a87&hm=a7c833dd72af8265079fff8da46237f1e2720602a5d0431a76dc250e8d732a56&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498372923348619375/Your_paragraph_text_18.png?ex=69f0ec07&is=69ef9a87&hm=a7c833dd72af8265079fff8da46237f1e2720602a5d0431a76dc250e8d732a56&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498372923348619375/Your_paragraph_text_18.png?ex=69f0ec07&is=69ef9a87&hm=a7c833dd72af8265079fff8da46237f1e2720602a5d0431a76dc250e8d732a56&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Jack Nicholson",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.57175"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498372923348619375/Your_paragraph_text_18.png?ex=69f0ec07&is=69ef9a87&hm=a7c833dd72af8265079fff8da46237f1e2720602a5d0431a76dc250e8d732a56&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-02d00453",
+        "title": "Anthony Hopkins",
+        "sources": [
+          {
+            "type": "Anthony Hopkins",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.57179"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390212659642428/1.png?ex=69f0fc21&is=69efaaa1&hm=624ad72c6fa42f605ba8af884cda6019b91e8450244def783fbe3a03b1a8e5ce&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390212659642428/1.png?ex=69f0fc21&is=69efaaa1&hm=624ad72c6fa42f605ba8af884cda6019b91e8450244def783fbe3a03b1a8e5ce&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390212659642428/1.png?ex=69f0fc21&is=69efaaa1&hm=624ad72c6fa42f605ba8af884cda6019b91e8450244def783fbe3a03b1a8e5ce&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Anthony Hopkins",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.57179"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390212659642428/1.png?ex=69f0fc21&is=69efaaa1&hm=624ad72c6fa42f605ba8af884cda6019b91e8450244def783fbe3a03b1a8e5ce&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-d64ac18f",
+        "title": "Morgan Freeman",
+        "sources": [
+          {
+            "type": "Morgan Freeman",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.57185"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390213389582396/2.png?ex=69f0fc21&is=69efaaa1&hm=fc32a1ef71d047281fdfda696be933216464993bd71ca21fd33b6f283a86949f&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390213389582396/2.png?ex=69f0fc21&is=69efaaa1&hm=fc32a1ef71d047281fdfda696be933216464993bd71ca21fd33b6f283a86949f&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390213389582396/2.png?ex=69f0fc21&is=69efaaa1&hm=fc32a1ef71d047281fdfda696be933216464993bd71ca21fd33b6f283a86949f&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Morgan Freeman",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.57185"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390213389582396/2.png?ex=69f0fc21&is=69efaaa1&hm=fc32a1ef71d047281fdfda696be933216464993bd71ca21fd33b6f283a86949f&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-ddb42afc",
+        "title": "Daniel Day-Lewis",
+        "sources": [
+          {
+            "type": "Daniel Day-Lewis",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.116366"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390214190563338/4.png?ex=69f0fc21&is=69efaaa1&hm=74f09dd2bc6d7e594c43cf5c7c2c66f5d54254a961bbded06ec992cf7b8630af&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390214190563338/4.png?ex=69f0fc21&is=69efaaa1&hm=74f09dd2bc6d7e594c43cf5c7c2c66f5d54254a961bbded06ec992cf7b8630af&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390214190563338/4.png?ex=69f0fc21&is=69efaaa1&hm=74f09dd2bc6d7e594c43cf5c7c2c66f5d54254a961bbded06ec992cf7b8630af&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Daniel Day-Lewis",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.116366"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498390214190563338/4.png?ex=69f0fc21&is=69efaaa1&hm=74f09dd2bc6d7e594c43cf5c7c2c66f5d54254a961bbded06ec992cf7b8630af&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-1f4c7ee0",
+        "title": "Christian Bale",
+        "sources": [
+          {
+            "type": "Christian Bale",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.57202"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498392678281252874/Your_paragraph_text_19.png?ex=69f0fe6d&is=69efaced&hm=9821695e0a52ac496166790a89d64e2d05fd549db2353b09d053e58ad4b5b8e9&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498392678281252874/Your_paragraph_text_19.png?ex=69f0fe6d&is=69efaced&hm=9821695e0a52ac496166790a89d64e2d05fd549db2353b09d053e58ad4b5b8e9&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498392678281252874/Your_paragraph_text_19.png?ex=69f0fe6d&is=69efaced&hm=9821695e0a52ac496166790a89d64e2d05fd549db2353b09d053e58ad4b5b8e9&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Christian Bale",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.57202"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498392678281252874/Your_paragraph_text_19.png?ex=69f0fe6d&is=69efaced&hm=9821695e0a52ac496166790a89d64e2d05fd549db2353b09d053e58ad4b5b8e9&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-e70f627a",
+        "title": "Jake Gyllenhaal",
+        "sources": [
+          {
+            "type": "Jake Gyllenhaal",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.77131"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905450487828/1.png?ex=69f10616&is=69efb496&hm=b75355d98ea38c47b72b819d2fbda840dff4a73537032a91a783fb2add7a5c70&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905450487828/1.png?ex=69f10616&is=69efb496&hm=b75355d98ea38c47b72b819d2fbda840dff4a73537032a91a783fb2add7a5c70&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905450487828/1.png?ex=69f10616&is=69efb496&hm=b75355d98ea38c47b72b819d2fbda840dff4a73537032a91a783fb2add7a5c70&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Jake Gyllenhaal",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.77131"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905450487828/1.png?ex=69f10616&is=69efb496&hm=b75355d98ea38c47b72b819d2fbda840dff4a73537032a91a783fb2add7a5c70&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-7d6f26b5",
+        "title": "Ryan Gosling",
+        "sources": [
+          {
+            "type": "Ryan Gosling",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.157927"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905903738971/2.png?ex=69f10616&is=69efb496&hm=b571e83dfcf16459d577bb8f0a1a327d47ffca545ec9606ad02ed3856c920d2c&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905903738971/2.png?ex=69f10616&is=69efb496&hm=b571e83dfcf16459d577bb8f0a1a327d47ffca545ec9606ad02ed3856c920d2c&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905903738971/2.png?ex=69f10616&is=69efb496&hm=b571e83dfcf16459d577bb8f0a1a327d47ffca545ec9606ad02ed3856c920d2c&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Ryan Gosling",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.157927"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498400905903738971/2.png?ex=69f10616&is=69efb496&hm=b571e83dfcf16459d577bb8f0a1a327d47ffca545ec9606ad02ed3856c920d2c&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-f19c3f68",
+        "title": "Margot Robbie",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.76456"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420557115428874/Your_paragraph_text_26.png?ex=69f11864&is=69efc6e4&hm=96915fbb5e4ab5f442d6e93e860e3e748254be62bcecc470e5428b8631366533&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420557115428874/Your_paragraph_text_26.png?ex=69f11864&is=69efc6e4&hm=96915fbb5e4ab5f442d6e93e860e3e748254be62bcecc470e5428b8631366533&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420557115428874/Your_paragraph_text_26.png?ex=69f11864&is=69efc6e4&hm=96915fbb5e4ab5f442d6e93e860e3e748254be62bcecc470e5428b8631366533&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.76456"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420557115428874/Your_paragraph_text_26.png?ex=69f11864&is=69efc6e4&hm=96915fbb5e4ab5f442d6e93e860e3e748254be62bcecc470e5428b8631366533&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-d9998593",
+        "title": "Natalie Portman",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.100770"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420418694873158/Your_paragraph_text_27.png?ex=69f11843&is=69efc6c3&hm=f47168053b113894a7f0a39ad375f9592192f28ac8d8c6b44a00f021dfba09b1&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420418694873158/Your_paragraph_text_27.png?ex=69f11843&is=69efc6c3&hm=f47168053b113894a7f0a39ad375f9592192f28ac8d8c6b44a00f021dfba09b1&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420418694873158/Your_paragraph_text_27.png?ex=69f11843&is=69efc6c3&hm=f47168053b113894a7f0a39ad375f9592192f28ac8d8c6b44a00f021dfba09b1&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.100770"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420418694873158/Your_paragraph_text_27.png?ex=69f11843&is=69efc6c3&hm=f47168053b113894a7f0a39ad375f9592192f28ac8d8c6b44a00f021dfba09b1&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-0b16da50",
+        "title": "Timothee Chalamet",
+        "sources": [
+          {
+            "type": "Chalamet",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.1397"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420838481924169/Your_paragraph_text_23.png?ex=69f118a7&is=69efc727&hm=fcf23b2d8d2930549b4c30ba57f6f01628a0ce1426a7dc8a3356ca01a21b0abe&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420838481924169/Your_paragraph_text_23.png?ex=69f118a7&is=69efc727&hm=fcf23b2d8d2930549b4c30ba57f6f01628a0ce1426a7dc8a3356ca01a21b0abe&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420838481924169/Your_paragraph_text_23.png?ex=69f118a7&is=69efc727&hm=fcf23b2d8d2930549b4c30ba57f6f01628a0ce1426a7dc8a3356ca01a21b0abe&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Chalamet",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.1397"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420838481924169/Your_paragraph_text_23.png?ex=69f118a7&is=69efc727&hm=fcf23b2d8d2930549b4c30ba57f6f01628a0ce1426a7dc8a3356ca01a21b0abe&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-ba706cd8",
+        "title": "Joaquin Pheonix",
+        "sources": [
+          {
+            "type": "Joaquin Phoenix",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.57200"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498419879328481380/Your_paragraph_text_22.png?ex=69f117c2&is=69efc642&hm=48528111b0bdd13165a3a5097551f2aca588005e04a933894f1d3926af082fd4&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498419879328481380/Your_paragraph_text_22.png?ex=69f117c2&is=69efc642&hm=48528111b0bdd13165a3a5097551f2aca588005e04a933894f1d3926af082fd4&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498419879328481380/Your_paragraph_text_22.png?ex=69f117c2&is=69efc642&hm=48528111b0bdd13165a3a5097551f2aca588005e04a933894f1d3926af082fd4&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Joaquin Phoenix",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.57200"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498419879328481380/Your_paragraph_text_22.png?ex=69f117c2&is=69efc642&hm=48528111b0bdd13165a3a5097551f2aca588005e04a933894f1d3926af082fd4&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-bdec7e7b",
+        "title": "Florence Pugh",
+        "sources": [
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.nobnobz.actor-florence-pugh-t50c8h9o4g"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420731762184212/Your_paragraph_text_25.png?ex=69f1188d&is=69efc70d&hm=5746c68c140576b5db46f34c230a4d71703c234bf5ff80ef24e4e041ff615bf4&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420731762184212/Your_paragraph_text_25.png?ex=69f1188d&is=69efc70d&hm=5746c68c140576b5db46f34c230a4d71703c234bf5ff80ef24e4e041ff615bf4&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420731762184212/Your_paragraph_text_25.png?ex=69f1188d&is=69efc70d&hm=5746c68c140576b5db46f34c230a4d71703c234bf5ff80ef24e4e041ff615bf4&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "all",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.nobnobz.actor-florence-pugh-t50c8h9o4g"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420731762184212/Your_paragraph_text_25.png?ex=69f1188d&is=69efc70d&hm=5746c68c140576b5db46f34c230a4d71703c234bf5ff80ef24e4e041ff615bf4&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-3ec82313",
+        "title": "Scarlett Johansson",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.114401"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420821960425603/Your_paragraph_text_21.png?ex=69f118a3&is=69efc723&hm=915a4bac49c17fa5d71bcb28cd082ab9158e004df2d041edc112a1e48b648d03&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420821960425603/Your_paragraph_text_21.png?ex=69f118a3&is=69efc723&hm=915a4bac49c17fa5d71bcb28cd082ab9158e004df2d041edc112a1e48b648d03&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420821960425603/Your_paragraph_text_21.png?ex=69f118a3&is=69efc723&hm=915a4bac49c17fa5d71bcb28cd082ab9158e004df2d041edc112a1e48b648d03&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.114401"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420821960425603/Your_paragraph_text_21.png?ex=69f118a3&is=69efc723&hm=915a4bac49c17fa5d71bcb28cd082ab9158e004df2d041edc112a1e48b648d03&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-76dc3819",
+        "title": "Cate Blanchett",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.120264"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420854466547882/Your_paragraph_text_24.png?ex=69f118ab&is=69efc72b&hm=b9ad3569f3bedc2b58441b9515f4017a026c87fbf4a34e93f27728c00f0397eb&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420854466547882/Your_paragraph_text_24.png?ex=69f118ab&is=69efc72b&hm=b9ad3569f3bedc2b58441b9515f4017a026c87fbf4a34e93f27728c00f0397eb&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420854466547882/Your_paragraph_text_24.png?ex=69f118ab&is=69efc72b&hm=b9ad3569f3bedc2b58441b9515f4017a026c87fbf4a34e93f27728c00f0397eb&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.120264"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498420854466547882/Your_paragraph_text_24.png?ex=69f118ab&is=69efc72b&hm=b9ad3569f3bedc2b58441b9515f4017a026c87fbf4a34e93f27728c00f0397eb&=&format=webp&quality=lossless&width=555&height=833"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-0f79a893",
+    "title": "Directores",
+    "folders": [
+      {
+        "id": "folder-02003496",
+        "title": "Peliculas por Cristopher Nolan",
+        "sources": [
+          {
+            "type": "Christopher Nolan",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.33385"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137158047764683/1.png?ex=69f01074&is=69eebef4&hm=eafd5cb4fef2510c926f9d7201c1cb1996cd731bba1868d575c140f93a715a88&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137158047764683/1.png?ex=69f01074&is=69eebef4&hm=eafd5cb4fef2510c926f9d7201c1cb1996cd731bba1868d575c140f93a715a88&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137158047764683/1.png?ex=69f01074&is=69eebef4&hm=eafd5cb4fef2510c926f9d7201c1cb1996cd731bba1868d575c140f93a715a88&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Christopher Nolan",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.33385"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137158047764683/1.png?ex=69f01074&is=69eebef4&hm=eafd5cb4fef2510c926f9d7201c1cb1996cd731bba1868d575c140f93a715a88&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-e1ddbbe7",
+        "title": "Peliculas - Scorsese",
+        "sources": [
+          {
+            "type": "Martin Scorsese",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.32865"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137286049660978/4.png?ex=69f01093&is=69eebf13&hm=b8c01fb014669345dc915c3722ec061856afd8ade43947feede3e5b1e4469143&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137286049660978/4.png?ex=69f01093&is=69eebf13&hm=b8c01fb014669345dc915c3722ec061856afd8ade43947feede3e5b1e4469143&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137286049660978/4.png?ex=69f01093&is=69eebf13&hm=b8c01fb014669345dc915c3722ec061856afd8ade43947feede3e5b1e4469143&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Martin Scorsese",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.32865"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137286049660978/4.png?ex=69f01093&is=69eebf13&hm=b8c01fb014669345dc915c3722ec061856afd8ade43947feede3e5b1e4469143&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-0730ae16",
+        "title": "Peliculas - David Fincher",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91029"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285386829966/2.png?ex=69f01092&is=69eebf12&hm=3a7a0a30b05a1b62e7ad8b696a4726cfaee6e489e034b3950d6337ac031688f1&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285386829966/2.png?ex=69f01092&is=69eebf12&hm=3a7a0a30b05a1b62e7ad8b696a4726cfaee6e489e034b3950d6337ac031688f1&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285386829966/2.png?ex=69f01092&is=69eebf12&hm=3a7a0a30b05a1b62e7ad8b696a4726cfaee6e489e034b3950d6337ac031688f1&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91029"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285386829966/2.png?ex=69f01092&is=69eebf12&hm=3a7a0a30b05a1b62e7ad8b696a4726cfaee6e489e034b3950d6337ac031688f1&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-6cd1acb7",
+        "title": "Peliculas - Tarantino",
+        "sources": [
+          {
+            "type": "Quentin Tarantino",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.139586"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285730766858/3.png?ex=69f01092&is=69eebf12&hm=4ad1d4e4e8d2de949cfd65511972f3f28e152e0cb76249509045824ee20e598f&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285730766858/3.png?ex=69f01092&is=69eebf12&hm=4ad1d4e4e8d2de949cfd65511972f3f28e152e0cb76249509045824ee20e598f&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285730766858/3.png?ex=69f01092&is=69eebf12&hm=4ad1d4e4e8d2de949cfd65511972f3f28e152e0cb76249509045824ee20e598f&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Quentin Tarantino",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.139586"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498137285730766858/3.png?ex=69f01092&is=69eebf12&hm=4ad1d4e4e8d2de949cfd65511972f3f28e152e0cb76249509045824ee20e598f&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-ead9ef77",
+        "title": "Peliculas - Kubrick",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91028"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498142523951026177/Your_paragraph_text_1.png?ex=69f01573&is=69eec3f3&hm=64bc1c3c0c9215b4295573d8fc56d4d2d49646a0c58e332923038e413687fdc4&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498142523951026177/Your_paragraph_text_1.png?ex=69f01573&is=69eec3f3&hm=64bc1c3c0c9215b4295573d8fc56d4d2d49646a0c58e332923038e413687fdc4&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498142523951026177/Your_paragraph_text_1.png?ex=69f01573&is=69eec3f3&hm=64bc1c3c0c9215b4295573d8fc56d4d2d49646a0c58e332923038e413687fdc4&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91028"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498142523951026177/Your_paragraph_text_1.png?ex=69f01573&is=69eec3f3&hm=64bc1c3c0c9215b4295573d8fc56d4d2d49646a0c58e332923038e413687fdc4&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-1ee2fcf3",
+        "title": "Peliculas - Villeneuve",
+        "sources": [
+          {
+            "type": "Denis Villeneuve",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.33240"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498139346807554078/1.png?ex=69f0127e&is=69eec0fe&hm=c7ee90cf0b126c374014119d6a5817bff2f560f92db91d7d6749067be7d392d5&=&format=webp&quality=lossless&width=468&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498139346807554078/1.png?ex=69f0127e&is=69eec0fe&hm=c7ee90cf0b126c374014119d6a5817bff2f560f92db91d7d6749067be7d392d5&=&format=webp&quality=lossless&width=468&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498139346807554078/1.png?ex=69f0127e&is=69eec0fe&hm=c7ee90cf0b126c374014119d6a5817bff2f560f92db91d7d6749067be7d392d5&=&format=webp&quality=lossless&width=468&height=703",
+        "catalogSources": [
+          {
+            "type": "Denis Villeneuve",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.33240"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498139346807554078/1.png?ex=69f0127e&is=69eec0fe&hm=c7ee90cf0b126c374014119d6a5817bff2f560f92db91d7d6749067be7d392d5&=&format=webp&quality=lossless&width=468&height=703"
+      },
+      {
+        "id": "folder-c8a914f0",
+        "title": "Peliculas - Anderson",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.26355"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498143682358935655/Your_paragraph_text_2.png?ex=69f01688&is=69eec508&hm=3cd4756e4036bc79df9a54b92aa0ac3f02a797d170cf0e2e7b5554143dc09e3d&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498143682358935655/Your_paragraph_text_2.png?ex=69f01688&is=69eec508&hm=3cd4756e4036bc79df9a54b92aa0ac3f02a797d170cf0e2e7b5554143dc09e3d&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498143682358935655/Your_paragraph_text_2.png?ex=69f01688&is=69eec508&hm=3cd4756e4036bc79df9a54b92aa0ac3f02a797d170cf0e2e7b5554143dc09e3d&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.26355"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498143682358935655/Your_paragraph_text_2.png?ex=69f01688&is=69eec508&hm=3cd4756e4036bc79df9a54b92aa0ac3f02a797d170cf0e2e7b5554143dc09e3d&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-b21020bf",
+        "title": "Peliculas - Spielberg",
+        "sources": [
+          {
+            "type": "Steven Spielberg",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.13072"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498144664899944659/Your_paragraph_text_3.png?ex=69f01772&is=69eec5f2&hm=07664667fb6066738b990d4518da888d6cfac512cb2645925750c31162db66fa&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498144664899944659/Your_paragraph_text_3.png?ex=69f01772&is=69eec5f2&hm=07664667fb6066738b990d4518da888d6cfac512cb2645925750c31162db66fa&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498144664899944659/Your_paragraph_text_3.png?ex=69f01772&is=69eec5f2&hm=07664667fb6066738b990d4518da888d6cfac512cb2645925750c31162db66fa&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Steven Spielberg",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.13072"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498144664899944659/Your_paragraph_text_3.png?ex=69f01772&is=69eec5f2&hm=07664667fb6066738b990d4518da888d6cfac512cb2645925750c31162db66fa&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-0753cf4d",
+        "title": "Peliculas - Scott",
+        "sources": [
+          {
+            "type": "Ridley Scott",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.32868"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498145269664190584/Your_paragraph_text_4.png?ex=69f01802&is=69eec682&hm=d81fd4314d35825908a8f0a5ebf973f55e7e0361f43f28b8eb664baa3ee52bbe&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498145269664190584/Your_paragraph_text_4.png?ex=69f01802&is=69eec682&hm=d81fd4314d35825908a8f0a5ebf973f55e7e0361f43f28b8eb664baa3ee52bbe&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498145269664190584/Your_paragraph_text_4.png?ex=69f01802&is=69eec682&hm=d81fd4314d35825908a8f0a5ebf973f55e7e0361f43f28b8eb664baa3ee52bbe&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Ridley Scott",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.32868"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498145269664190584/Your_paragraph_text_4.png?ex=69f01802&is=69eec682&hm=d81fd4314d35825908a8f0a5ebf973f55e7e0361f43f28b8eb664baa3ee52bbe&=&format=webp&quality=lossless&width=555&height=833"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-c70534a6",
+    "title": "Cine Internacional",
+    "folders": [
+      {
+        "id": "folder-873cbfcc",
+        "title": "Argentina",
+        "sources": [
+          {
+            "type": "Cine Argentino",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.4736672"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498176943064092722/5D599AED-2827-45BE-B4CD-355572CE09CD.png?ex=69f03582&is=69eee402&hm=c9717c221d5b84f9d13e3062e0a79e9465dd42a2e5a0a04f6c71b155d1dc279f&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498176943064092722/5D599AED-2827-45BE-B4CD-355572CE09CD.png?ex=69f03582&is=69eee402&hm=c9717c221d5b84f9d13e3062e0a79e9465dd42a2e5a0a04f6c71b155d1dc279f&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498176943064092722/5D599AED-2827-45BE-B4CD-355572CE09CD.png?ex=69f03582&is=69eee402&hm=c9717c221d5b84f9d13e3062e0a79e9465dd42a2e5a0a04f6c71b155d1dc279f&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Cine Argentino",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.4736672"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498176943064092722/5D599AED-2827-45BE-B4CD-355572CE09CD.png?ex=69f03582&is=69eee402&hm=c9717c221d5b84f9d13e3062e0a79e9465dd42a2e5a0a04f6c71b155d1dc279f&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-5c58ac9d",
+        "title": "Francia",
+        "sources": [
+          {
+            "type": "Cine Frances",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.19874111"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498178713664229507/Your_paragraph_text_11.png?ex=69f03728&is=69eee5a8&hm=fa0cfea7fcb1710b1c63e1ba099238fd573c9c69b2a9a958e551ae9427192b50&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498178713664229507/Your_paragraph_text_11.png?ex=69f03728&is=69eee5a8&hm=fa0cfea7fcb1710b1c63e1ba099238fd573c9c69b2a9a958e551ae9427192b50&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498178713664229507/Your_paragraph_text_11.png?ex=69f03728&is=69eee5a8&hm=fa0cfea7fcb1710b1c63e1ba099238fd573c9c69b2a9a958e551ae9427192b50&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Cine Frances",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.19874111"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498178713664229507/Your_paragraph_text_11.png?ex=69f03728&is=69eee5a8&hm=fa0cfea7fcb1710b1c63e1ba099238fd573c9c69b2a9a958e551ae9427192b50&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-0dd6a620",
+        "title": "Corea Del Sur",
+        "sources": [
+          {
+            "type": "Cine Coreano",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.24461494"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179073988628490/Your_paragraph_text_12.png?ex=69f0377e&is=69eee5fe&hm=b170a820b19b889ed08c25dce771b985436f6e26ba48eeecc7a12086eb9c2f68&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179073988628490/Your_paragraph_text_12.png?ex=69f0377e&is=69eee5fe&hm=b170a820b19b889ed08c25dce771b985436f6e26ba48eeecc7a12086eb9c2f68&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179073988628490/Your_paragraph_text_12.png?ex=69f0377e&is=69eee5fe&hm=b170a820b19b889ed08c25dce771b985436f6e26ba48eeecc7a12086eb9c2f68&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Cine Coreano",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.24461494"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179073988628490/Your_paragraph_text_12.png?ex=69f0377e&is=69eee5fe&hm=b170a820b19b889ed08c25dce771b985436f6e26ba48eeecc7a12086eb9c2f68&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-78ca0aa9",
+        "title": "Spain",
+        "sources": [
+          {
+            "type": "Cine Español",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.2537229"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179623958089778/63DB637B-257D-4013-92FB-5C521ACD3299.png?ex=69f03801&is=69eee681&hm=405e9abf737695bdc2fac4b9ee2c8016d0efb3eeaa99feb2aa36020b512d842d&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179623958089778/63DB637B-257D-4013-92FB-5C521ACD3299.png?ex=69f03801&is=69eee681&hm=405e9abf737695bdc2fac4b9ee2c8016d0efb3eeaa99feb2aa36020b512d842d&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179623958089778/63DB637B-257D-4013-92FB-5C521ACD3299.png?ex=69f03801&is=69eee681&hm=405e9abf737695bdc2fac4b9ee2c8016d0efb3eeaa99feb2aa36020b512d842d&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "Cine Español",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.2537229"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179623958089778/63DB637B-257D-4013-92FB-5C521ACD3299.png?ex=69f03801&is=69eee681&hm=405e9abf737695bdc2fac4b9ee2c8016d0efb3eeaa99feb2aa36020b512d842d&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-f9f9da9e",
+        "title": "Italia",
+        "sources": [
+          {
+            "type": "Cine Italiano",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.809407"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179991052095619/5A972C6A-746E-4AAE-A6F0-587CC990F2A9.png?ex=69f03858&is=69eee6d8&hm=12c2cd7435d773cd5c47f7925ca06e4f76e62ecf82c987f9ec29e82057f592e9&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179991052095619/5A972C6A-746E-4AAE-A6F0-587CC990F2A9.png?ex=69f03858&is=69eee6d8&hm=12c2cd7435d773cd5c47f7925ca06e4f76e62ecf82c987f9ec29e82057f592e9&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179991052095619/5A972C6A-746E-4AAE-A6F0-587CC990F2A9.png?ex=69f03858&is=69eee6d8&hm=12c2cd7435d773cd5c47f7925ca06e4f76e62ecf82c987f9ec29e82057f592e9&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Cine Italiano",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.809407"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498179991052095619/5A972C6A-746E-4AAE-A6F0-587CC990F2A9.png?ex=69f03858&is=69eee6d8&hm=12c2cd7435d773cd5c47f7925ca06e4f76e62ecf82c987f9ec29e82057f592e9&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-c40e452d",
+        "title": "Japon",
+        "sources": [
+          {
+            "type": "Cine Japones",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "trakt.list.2135933"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443431431901254/8DB23724-B757-4160-ACBE-D2A99BB835D3.png?ex=69f12db1&is=69efdc31&hm=f76076364b5f789e5a2d103c5d9fa928b681018e432beaa2c15e249caf597025&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443431431901254/8DB23724-B757-4160-ACBE-D2A99BB835D3.png?ex=69f12db1&is=69efdc31&hm=f76076364b5f789e5a2d103c5d9fa928b681018e432beaa2c15e249caf597025&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443431431901254/8DB23724-B757-4160-ACBE-D2A99BB835D3.png?ex=69f12db1&is=69efdc31&hm=f76076364b5f789e5a2d103c5d9fa928b681018e432beaa2c15e249caf597025&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "Cine Japones",
+            "addonId": "aio-metadata",
+            "catalogId": "trakt.list.2135933"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443431431901254/8DB23724-B757-4160-ACBE-D2A99BB835D3.png?ex=69f12db1&is=69efdc31&hm=f76076364b5f789e5a2d103c5d9fa928b681018e432beaa2c15e249caf597025&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-e2f417ee",
+        "title": "Reino Unido",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "letterboxd.479Zo"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443865978568918/D5E30FB6-180A-45C4-938D-9800A3373593.png?ex=69f12e19&is=69efdc99&hm=10207f03485ec48ece4d16a1e4d54a7d72ab805c5a0fa10d8385bcf068923315&=&format=webp&quality=lossless&width=555&height=833",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443865978568918/D5E30FB6-180A-45C4-938D-9800A3373593.png?ex=69f12e19&is=69efdc99&hm=10207f03485ec48ece4d16a1e4d54a7d72ab805c5a0fa10d8385bcf068923315&=&format=webp&quality=lossless&width=555&height=833",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443865978568918/D5E30FB6-180A-45C4-938D-9800A3373593.png?ex=69f12e19&is=69efdc99&hm=10207f03485ec48ece4d16a1e4d54a7d72ab805c5a0fa10d8385bcf068923315&=&format=webp&quality=lossless&width=555&height=833",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "letterboxd.479Zo"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498443865978568918/D5E30FB6-180A-45C4-938D-9800A3373593.png?ex=69f12e19&is=69efdc99&hm=10207f03485ec48ece4d16a1e4d54a7d72ab805c5a0fa10d8385bcf068923315&=&format=webp&quality=lossless&width=555&height=833"
+      },
+      {
+        "id": "folder-b90b8587",
+        "title": "Alemania",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.165498"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498444530859507853/A3C74514-7A09-4D2C-B187-B9C96BDF9F55.png?ex=69f12eb7&is=69efdd37&hm=c16f0a75d77b68cdb0a01e7425330a99b8f5c807dcc85915ccad8862fa54a64e&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498444530859507853/A3C74514-7A09-4D2C-B187-B9C96BDF9F55.png?ex=69f12eb7&is=69efdd37&hm=c16f0a75d77b68cdb0a01e7425330a99b8f5c807dcc85915ccad8862fa54a64e&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498444530859507853/A3C74514-7A09-4D2C-B187-B9C96BDF9F55.png?ex=69f12eb7&is=69efdd37&hm=c16f0a75d77b68cdb0a01e7425330a99b8f5c807dcc85915ccad8862fa54a64e&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.165498"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498444530859507853/A3C74514-7A09-4D2C-B187-B9C96BDF9F55.png?ex=69f12eb7&is=69efdd37&hm=c16f0a75d77b68cdb0a01e7425330a99b8f5c807dcc85915ccad8862fa54a64e&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-e02c67c0",
+        "title": "Mexico",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.64637"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498445129080377374/90E2C099-8FFA-4D05-B451-E0B040610B5D.png?ex=69f12f46&is=69efddc6&hm=26f5c2a16ecdb7e1ad63a6417c35288a74dbce06ccc24ed73a0f0fc58928e071&=&format=webp&quality=lossless&width=291&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498445129080377374/90E2C099-8FFA-4D05-B451-E0B040610B5D.png?ex=69f12f46&is=69efddc6&hm=26f5c2a16ecdb7e1ad63a6417c35288a74dbce06ccc24ed73a0f0fc58928e071&=&format=webp&quality=lossless&width=291&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498445129080377374/90E2C099-8FFA-4D05-B451-E0B040610B5D.png?ex=69f12f46&is=69efddc6&hm=26f5c2a16ecdb7e1ad63a6417c35288a74dbce06ccc24ed73a0f0fc58928e071&=&format=webp&quality=lossless&width=291&height=438",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.64637"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498445129080377374/90E2C099-8FFA-4D05-B451-E0B040610B5D.png?ex=69f12f46&is=69efddc6&hm=26f5c2a16ecdb7e1ad63a6417c35288a74dbce06ccc24ed73a0f0fc58928e071&=&format=webp&quality=lossless&width=291&height=438"
+      },
+      {
+        "id": "folder-48de20af",
+        "title": "Brazil",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.136413"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "POSTER",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498450198010138715/CD827C21-E400-4A1F-A910-805DB29FCFF9.png?ex=69f133ff&is=69efe27f&hm=a29e7e6a761bfb92c48ee3f1e7df8334228e5d72a9e274d5d2690a197bc78cd5&=&format=webp&quality=lossless&width=293&height=438",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498450198010138715/CD827C21-E400-4A1F-A910-805DB29FCFF9.png?ex=69f133ff&is=69efe27f&hm=a29e7e6a761bfb92c48ee3f1e7df8334228e5d72a9e274d5d2690a197bc78cd5&=&format=webp&quality=lossless&width=293&height=438",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498450198010138715/CD827C21-E400-4A1F-A910-805DB29FCFF9.png?ex=69f133ff&is=69efe27f&hm=a29e7e6a761bfb92c48ee3f1e7df8334228e5d72a9e274d5d2690a197bc78cd5&=&format=webp&quality=lossless&width=293&height=438",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.136413"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498450198010138715/CD827C21-E400-4A1F-A910-805DB29FCFF9.png?ex=69f133ff&is=69efe27f&hm=a29e7e6a761bfb92c48ee3f1e7df8334228e5d72a9e274d5d2690a197bc78cd5&=&format=webp&quality=lossless&width=293&height=438"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-b48a9ba9",
+    "title": "Premios y Festivales",
+    "folders": [
+      {
+        "id": "folder-13ece7fb",
+        "title": "Festival De Cannes",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.99248"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498110502428217394/DB2BA8ED-0322-4397-9C14-4AC7E4872FE3.png?ex=69eff7a1&is=69eea621&hm=99d5d94cc958a42c3db8f27488e39b6ec33c090bdea8e0908f85849dc8ad5326&=&format=webp&quality=lossless&width=1405&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498110502428217394/DB2BA8ED-0322-4397-9C14-4AC7E4872FE3.png?ex=69eff7a1&is=69eea621&hm=99d5d94cc958a42c3db8f27488e39b6ec33c090bdea8e0908f85849dc8ad5326&=&format=webp&quality=lossless&width=1405&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498110502428217394/DB2BA8ED-0322-4397-9C14-4AC7E4872FE3.png?ex=69eff7a1&is=69eea621&hm=99d5d94cc958a42c3db8f27488e39b6ec33c090bdea8e0908f85849dc8ad5326&=&format=webp&quality=lossless&width=1405&height=703",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.99248"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498110502428217394/DB2BA8ED-0322-4397-9C14-4AC7E4872FE3.png?ex=69eff7a1&is=69eea621&hm=99d5d94cc958a42c3db8f27488e39b6ec33c090bdea8e0908f85849dc8ad5326&=&format=webp&quality=lossless&width=1405&height=703"
+      },
+      {
+        "id": "folder-9f20fdd5",
+        "title": "La Academia",
+        "sources": [
+          {
+            "type": "Ganadores de Oscars",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.96348"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.143797"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498111611775357038/CF8A1A2E-AE20-4ECE-A1DC-9C74E7BD1590.png?ex=69eff8a9&is=69eea729&hm=1d8f8fc47ce7b51e665c86aa3ce7bf1534cffc387157756712c8755118cb23f9&=&format=webp&quality=lossless&width=1405&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498111611775357038/CF8A1A2E-AE20-4ECE-A1DC-9C74E7BD1590.png?ex=69eff8a9&is=69eea729&hm=1d8f8fc47ce7b51e665c86aa3ce7bf1534cffc387157756712c8755118cb23f9&=&format=webp&quality=lossless&width=1405&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498111611775357038/CF8A1A2E-AE20-4ECE-A1DC-9C74E7BD1590.png?ex=69eff8a9&is=69eea729&hm=1d8f8fc47ce7b51e665c86aa3ce7bf1534cffc387157756712c8755118cb23f9&=&format=webp&quality=lossless&width=1405&height=703",
+        "catalogSources": [
+          {
+            "type": "Ganadores de Oscars",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.96348"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.143797"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498111611775357038/CF8A1A2E-AE20-4ECE-A1DC-9C74E7BD1590.png?ex=69eff8a9&is=69eea729&hm=1d8f8fc47ce7b51e665c86aa3ce7bf1534cffc387157756712c8755118cb23f9&=&format=webp&quality=lossless&width=1405&height=703"
+      },
+      {
+        "id": "folder-5b1951d2",
+        "title": "Festival de Venecia",
+        "sources": [
+          {
+            "type": "Ganadores - Venice",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.160239"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498112489135804548/DEA2D8C2-9B9A-4073-B09A-DB482E3998E9.png?ex=69eff97a&is=69eea7fa&hm=ab980db1f176c6184b15846dc8c47c4df22b55ea95d94e389de7324f94d2fc16&=&format=webp&quality=lossless&width=1405&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498112489135804548/DEA2D8C2-9B9A-4073-B09A-DB482E3998E9.png?ex=69eff97a&is=69eea7fa&hm=ab980db1f176c6184b15846dc8c47c4df22b55ea95d94e389de7324f94d2fc16&=&format=webp&quality=lossless&width=1405&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498112489135804548/DEA2D8C2-9B9A-4073-B09A-DB482E3998E9.png?ex=69eff97a&is=69eea7fa&hm=ab980db1f176c6184b15846dc8c47c4df22b55ea95d94e389de7324f94d2fc16&=&format=webp&quality=lossless&width=1405&height=703",
+        "catalogSources": [
+          {
+            "type": "Ganadores - Venice",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.160239"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498112489135804548/DEA2D8C2-9B9A-4073-B09A-DB482E3998E9.png?ex=69eff97a&is=69eea7fa&hm=ab980db1f176c6184b15846dc8c47c4df22b55ea95d94e389de7324f94d2fc16&=&format=webp&quality=lossless&width=1405&height=703"
+      },
+      {
+        "id": "folder-a00cce39",
+        "title": "Premios BAFTA",
+        "sources": [
+          {
+            "type": "Ganadores - BAFTA",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.160235"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113001251930143/6DD3165E-C616-4EA7-B215-94881217BF96.png?ex=69eff9f5&is=69eea875&hm=1e63261607b313be26e691aeac6ab99d302facd673eead018e6f48b0d9176c5b&=&format=webp&quality=lossless&width=688&height=344",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113001251930143/6DD3165E-C616-4EA7-B215-94881217BF96.png?ex=69eff9f5&is=69eea875&hm=1e63261607b313be26e691aeac6ab99d302facd673eead018e6f48b0d9176c5b&=&format=webp&quality=lossless&width=688&height=344",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113001251930143/6DD3165E-C616-4EA7-B215-94881217BF96.png?ex=69eff9f5&is=69eea875&hm=1e63261607b313be26e691aeac6ab99d302facd673eead018e6f48b0d9176c5b&=&format=webp&quality=lossless&width=688&height=344",
+        "catalogSources": [
+          {
+            "type": "Ganadores - BAFTA",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.160235"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113001251930143/6DD3165E-C616-4EA7-B215-94881217BF96.png?ex=69eff9f5&is=69eea875&hm=1e63261607b313be26e691aeac6ab99d302facd673eead018e6f48b0d9176c5b&=&format=webp&quality=lossless&width=688&height=344"
+      },
+      {
+        "id": "folder-ffe6c50b",
+        "title": "Golden Globes",
+        "sources": [
+          {
+            "type": "Ganadores - Golden Globes",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.159385"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113407956680794/7ACD5C2D-DB08-46A7-9485-2731D1BB9955.png?ex=69effa56&is=69eea8d6&hm=fbb4b52d844e515783d71a08f545cf1c23f1b299c2fd67221196a55879cb4fbf&=&format=webp&quality=lossless&width=1405&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113407956680794/7ACD5C2D-DB08-46A7-9485-2731D1BB9955.png?ex=69effa56&is=69eea8d6&hm=fbb4b52d844e515783d71a08f545cf1c23f1b299c2fd67221196a55879cb4fbf&=&format=webp&quality=lossless&width=1405&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113407956680794/7ACD5C2D-DB08-46A7-9485-2731D1BB9955.png?ex=69effa56&is=69eea8d6&hm=fbb4b52d844e515783d71a08f545cf1c23f1b299c2fd67221196a55879cb4fbf&=&format=webp&quality=lossless&width=1405&height=703",
+        "catalogSources": [
+          {
+            "type": "Ganadores - Golden Globes",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.159385"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498113407956680794/7ACD5C2D-DB08-46A7-9485-2731D1BB9955.png?ex=69effa56&is=69eea8d6&hm=fbb4b52d844e515783d71a08f545cf1c23f1b299c2fd67221196a55879cb4fbf&=&format=webp&quality=lossless&width=1405&height=703"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-61597a3c",
+    "title": "Decadas",
+    "folders": [
+      {
+        "id": "folder-e6a1ba0a",
+        "title": "1960s",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.144321"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184616882864328/F5C9EA42-CA39-4475-8ACB-97219C777A29.png?ex=69f03ca7&is=69eeeb27&hm=923fc0d3f07403dfce62384966f953b0876905e18bb94ef965ebe646f148fd8d&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184616882864328/F5C9EA42-CA39-4475-8ACB-97219C777A29.png?ex=69f03ca7&is=69eeeb27&hm=923fc0d3f07403dfce62384966f953b0876905e18bb94ef965ebe646f148fd8d&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184616882864328/F5C9EA42-CA39-4475-8ACB-97219C777A29.png?ex=69f03ca7&is=69eeeb27&hm=923fc0d3f07403dfce62384966f953b0876905e18bb94ef965ebe646f148fd8d&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.144321"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184616882864328/F5C9EA42-CA39-4475-8ACB-97219C777A29.png?ex=69f03ca7&is=69eeeb27&hm=923fc0d3f07403dfce62384966f953b0876905e18bb94ef965ebe646f148fd8d&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-795f6ca2",
+        "title": "1970s",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55175"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55700"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186470928941206/AA5F6B69-8ECA-474A-81D0-D250C429F33E.png?ex=69f03e61&is=69eeece1&hm=b8dbb11032dd04ba290de3284010233827362cfa1879507647417fd63949e5f4&=&format=webp&quality=lossless&width=1249&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186470928941206/AA5F6B69-8ECA-474A-81D0-D250C429F33E.png?ex=69f03e61&is=69eeece1&hm=b8dbb11032dd04ba290de3284010233827362cfa1879507647417fd63949e5f4&=&format=webp&quality=lossless&width=1249&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186470928941206/AA5F6B69-8ECA-474A-81D0-D250C429F33E.png?ex=69f03e61&is=69eeece1&hm=b8dbb11032dd04ba290de3284010233827362cfa1879507647417fd63949e5f4&=&format=webp&quality=lossless&width=1249&height=703",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55175"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55700"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186470928941206/AA5F6B69-8ECA-474A-81D0-D250C429F33E.png?ex=69f03e61&is=69eeece1&hm=b8dbb11032dd04ba290de3284010233827362cfa1879507647417fd63949e5f4&=&format=webp&quality=lossless&width=1249&height=703"
+      },
+      {
+        "id": "folder-8c5e7378",
+        "title": "1980s",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55174"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55699"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186906016419850/AF22BD80-093C-4B4F-B640-CF409661AB1F.png?ex=69f03ec9&is=69eeed49&hm=6efb95b1a397517cedb31931c400ee5c7cf38a16328ca092d4d8146c1e6baea0&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186906016419850/AF22BD80-093C-4B4F-B640-CF409661AB1F.png?ex=69f03ec9&is=69eeed49&hm=6efb95b1a397517cedb31931c400ee5c7cf38a16328ca092d4d8146c1e6baea0&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186906016419850/AF22BD80-093C-4B4F-B640-CF409661AB1F.png?ex=69f03ec9&is=69eeed49&hm=6efb95b1a397517cedb31931c400ee5c7cf38a16328ca092d4d8146c1e6baea0&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55174"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55699"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498186906016419850/AF22BD80-093C-4B4F-B640-CF409661AB1F.png?ex=69f03ec9&is=69eeed49&hm=6efb95b1a397517cedb31931c400ee5c7cf38a16328ca092d4d8146c1e6baea0&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-0fbc161a",
+        "title": "1990s",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55173"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55698"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498187934933975130/Gemini_Generated_Image_ye8d6kye8d6kye8d.png?ex=69f03fbe&is=69eeee3e&hm=e19c5c04813944f5cfbab55f46087a1293f707ed9088fac70867a10fb648019c&=&format=webp&quality=lossless&width=688&height=384",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498187934933975130/Gemini_Generated_Image_ye8d6kye8d6kye8d.png?ex=69f03fbe&is=69eeee3e&hm=e19c5c04813944f5cfbab55f46087a1293f707ed9088fac70867a10fb648019c&=&format=webp&quality=lossless&width=688&height=384",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498187934933975130/Gemini_Generated_Image_ye8d6kye8d6kye8d.png?ex=69f03fbe&is=69eeee3e&hm=e19c5c04813944f5cfbab55f46087a1293f707ed9088fac70867a10fb648019c&=&format=webp&quality=lossless&width=688&height=384",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55173"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55698"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498187934933975130/Gemini_Generated_Image_ye8d6kye8d6kye8d.png?ex=69f03fbe&is=69eeee3e&hm=e19c5c04813944f5cfbab55f46087a1293f707ed9088fac70867a10fb648019c&=&format=webp&quality=lossless&width=688&height=384"
+      },
+      {
+        "id": "folder-33465711",
+        "title": "2000s",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55172"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55697"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184114342203542/F9080946-EC5C-4CF3-99E7-03660318F2BF.png?ex=69f03c2f&is=69eeeaaf&hm=c2557fbbe0f1e838b8b239e5e3bd33d85b3e2e25cf0e1a8a4830d2e90a692869&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184114342203542/F9080946-EC5C-4CF3-99E7-03660318F2BF.png?ex=69f03c2f&is=69eeeaaf&hm=c2557fbbe0f1e838b8b239e5e3bd33d85b3e2e25cf0e1a8a4830d2e90a692869&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184114342203542/F9080946-EC5C-4CF3-99E7-03660318F2BF.png?ex=69f03c2f&is=69eeeaaf&hm=c2557fbbe0f1e838b8b239e5e3bd33d85b3e2e25cf0e1a8a4830d2e90a692869&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55172"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55697"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498184114342203542/F9080946-EC5C-4CF3-99E7-03660318F2BF.png?ex=69f03c2f&is=69eeeaaf&hm=c2557fbbe0f1e838b8b239e5e3bd33d85b3e2e25cf0e1a8a4830d2e90a692869&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-259d704d",
+        "title": "2010s",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55171"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55696"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498188769612795944/Untitled_design_11.png?ex=69f04085&is=69eeef05&hm=7c59778138ec50e0a3dd6e464e06115384c87730d6696180782c14176cd3a6e9&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498188769612795944/Untitled_design_11.png?ex=69f04085&is=69eeef05&hm=7c59778138ec50e0a3dd6e464e06115384c87730d6696180782c14176cd3a6e9&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498188769612795944/Untitled_design_11.png?ex=69f04085&is=69eeef05&hm=7c59778138ec50e0a3dd6e464e06115384c87730d6696180782c14176cd3a6e9&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55171"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55696"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498188769612795944/Untitled_design_11.png?ex=69f04085&is=69eeef05&hm=7c59778138ec50e0a3dd6e464e06115384c87730d6696180782c14176cd3a6e9&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-5ab4f146",
+        "title": "2020s",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55170"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55695"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498189581642895360/Untitled_design_12.png?ex=69f04147&is=69eeefc7&hm=8dea44f5967ded41db21c338e6047f18557a2be87579f2081d7aa0917676f0fb&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498189581642895360/Untitled_design_12.png?ex=69f04147&is=69eeefc7&hm=8dea44f5967ded41db21c338e6047f18557a2be87579f2081d7aa0917676f0fb&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498189581642895360/Untitled_design_12.png?ex=69f04147&is=69eeefc7&hm=8dea44f5967ded41db21c338e6047f18557a2be87579f2081d7aa0917676f0fb&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55170"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55695"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498189581642895360/Untitled_design_12.png?ex=69f04147&is=69eeefc7&hm=8dea44f5967ded41db21c338e6047f18557a2be87579f2081d7aa0917676f0fb&=&format=webp&quality=lossless&width=688&height=388"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-7af5e5cd",
+    "title": "Especiales Festividades",
+    "folders": [
+      {
+        "id": "folder-4669c314",
+        "title": "Navidad",
+        "sources": [
+          {
+            "type": "Especiales Navidad",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.8113"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498174495045718066/Untitled_design_10.png?ex=69f0333a&is=69eee1ba&hm=a79591d7f5a8bc0b68a099eaf47ff9ae73943c00337bd0da5d779dc5d12dc953&=&format=webp&quality=lossless&width=1248&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498174495045718066/Untitled_design_10.png?ex=69f0333a&is=69eee1ba&hm=a79591d7f5a8bc0b68a099eaf47ff9ae73943c00337bd0da5d779dc5d12dc953&=&format=webp&quality=lossless&width=1248&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498174495045718066/Untitled_design_10.png?ex=69f0333a&is=69eee1ba&hm=a79591d7f5a8bc0b68a099eaf47ff9ae73943c00337bd0da5d779dc5d12dc953&=&format=webp&quality=lossless&width=1248&height=703",
+        "catalogSources": [
+          {
+            "type": "Especiales Navidad",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.8113"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498174495045718066/Untitled_design_10.png?ex=69f0333a&is=69eee1ba&hm=a79591d7f5a8bc0b68a099eaf47ff9ae73943c00337bd0da5d779dc5d12dc953&=&format=webp&quality=lossless&width=1248&height=703"
+      },
+      {
+        "id": "folder-34ce57d5",
+        "title": "Halloween",
+        "sources": [
+          {
+            "type": "Peliculas de Halloween",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.41422"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175444024033321/4906B024-781D-4190-B8C6-61CF97BD2C7A.png?ex=69f0341c&is=69eee29c&hm=04a0461ac8392992efb8ea71b8b4634d2d4c95ddb7b05d1dc12e60f7f1f657ec&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175444024033321/4906B024-781D-4190-B8C6-61CF97BD2C7A.png?ex=69f0341c&is=69eee29c&hm=04a0461ac8392992efb8ea71b8b4634d2d4c95ddb7b05d1dc12e60f7f1f657ec&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175444024033321/4906B024-781D-4190-B8C6-61CF97BD2C7A.png?ex=69f0341c&is=69eee29c&hm=04a0461ac8392992efb8ea71b8b4634d2d4c95ddb7b05d1dc12e60f7f1f657ec&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "Peliculas de Halloween",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.41422"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175444024033321/4906B024-781D-4190-B8C6-61CF97BD2C7A.png?ex=69f0341c&is=69eee29c&hm=04a0461ac8392992efb8ea71b8b4634d2d4c95ddb7b05d1dc12e60f7f1f657ec&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-6d48793c",
+        "title": "San Valentin",
+        "sources": [
+          {
+            "type": "Especial de Navidad",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.25311"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175923877449758/9EC1464E-9105-4D6D-843D-4C2907F20936.png?ex=69f0348f&is=69eee30f&hm=a5a58f3659e8b50817d226a2684359632a15f66dda0f0b1fecf1a120f4e125d3&=&format=webp&quality=lossless&width=1248&height=703",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175923877449758/9EC1464E-9105-4D6D-843D-4C2907F20936.png?ex=69f0348f&is=69eee30f&hm=a5a58f3659e8b50817d226a2684359632a15f66dda0f0b1fecf1a120f4e125d3&=&format=webp&quality=lossless&width=1248&height=703",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175923877449758/9EC1464E-9105-4D6D-843D-4C2907F20936.png?ex=69f0348f&is=69eee30f&hm=a5a58f3659e8b50817d226a2684359632a15f66dda0f0b1fecf1a120f4e125d3&=&format=webp&quality=lossless&width=1248&height=703",
+        "catalogSources": [
+          {
+            "type": "Especial de Navidad",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.25311"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498175923877449758/9EC1464E-9105-4D6D-843D-4C2907F20936.png?ex=69f0348f&is=69eee30f&hm=a5a58f3659e8b50817d226a2684359632a15f66dda0f0b1fecf1a120f4e125d3&=&format=webp&quality=lossless&width=1248&height=703"
+      },
+      {
+        "id": "folder-dd2c2f80",
+        "title": "St Patricks",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.152380"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498440610552746094/371D9385-FDA6-4681-90CA-24A77282F0A8.png?ex=69f12b11&is=69efd991&hm=5eb4f1a081517b5df75a2f848d844ca8cf1f815361384c7bad03d1f10429ecc9&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498440610552746094/371D9385-FDA6-4681-90CA-24A77282F0A8.png?ex=69f12b11&is=69efd991&hm=5eb4f1a081517b5df75a2f848d844ca8cf1f815361384c7bad03d1f10429ecc9&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498440610552746094/371D9385-FDA6-4681-90CA-24A77282F0A8.png?ex=69f12b11&is=69efd991&hm=5eb4f1a081517b5df75a2f848d844ca8cf1f815361384c7bad03d1f10429ecc9&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.152380"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498440610552746094/371D9385-FDA6-4681-90CA-24A77282F0A8.png?ex=69f12b11&is=69efd991&hm=5eb4f1a081517b5df75a2f848d844ca8cf1f815361384c7bad03d1f10429ecc9&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-13c538c1",
+        "title": "Dia De Los Muertos",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "letterboxd.dRMdQ"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441078179762247/2815F676-A683-4CE3-BD2E-0037216A814D.png?ex=69f12b80&is=69efda00&hm=443b0b74b8b679e9a15927b680c2dbc19e28d31f84aa653c876ca696050956d2&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441078179762247/2815F676-A683-4CE3-BD2E-0037216A814D.png?ex=69f12b80&is=69efda00&hm=443b0b74b8b679e9a15927b680c2dbc19e28d31f84aa653c876ca696050956d2&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441078179762247/2815F676-A683-4CE3-BD2E-0037216A814D.png?ex=69f12b80&is=69efda00&hm=443b0b74b8b679e9a15927b680c2dbc19e28d31f84aa653c876ca696050956d2&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "letterboxd.dRMdQ"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441078179762247/2815F676-A683-4CE3-BD2E-0037216A814D.png?ex=69f12b80&is=69efda00&hm=443b0b74b8b679e9a15927b680c2dbc19e28d31f84aa653c876ca696050956d2&=&format=webp&quality=lossless&width=688&height=388"
+      },
+      {
+        "id": "folder-16c31f7f",
+        "title": "Thanksgiving",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.121112"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441419751166052/63EC2AAA-9FD9-462F-A046-57EFB7EF9359.png?ex=69f12bd2&is=69efda52&hm=ea301810483b3024ecd486803151bc4b67ca9edfcd53b5f2bfc3b98c7336fab0&=&format=webp&quality=lossless&width=688&height=388",
+        "titleLogoUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441419751166052/63EC2AAA-9FD9-462F-A046-57EFB7EF9359.png?ex=69f12bd2&is=69efda52&hm=ea301810483b3024ecd486803151bc4b67ca9edfcd53b5f2bfc3b98c7336fab0&=&format=webp&quality=lossless&width=688&height=388",
+        "coverImageUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441419751166052/63EC2AAA-9FD9-462F-A046-57EFB7EF9359.png?ex=69f12bd2&is=69efda52&hm=ea301810483b3024ecd486803151bc4b67ca9edfcd53b5f2bfc3b98c7336fab0&=&format=webp&quality=lossless&width=688&height=388",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.121112"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://media.discordapp.net/attachments/1489060533843001535/1498441419751166052/63EC2AAA-9FD9-462F-A046-57EFB7EF9359.png?ex=69f12bd2&is=69efda52&hm=ea301810483b3024ecd486803151bc4b67ca9edfcd53b5f2bfc3b98c7336fab0&=&format=webp&quality=lossless&width=688&height=388"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "focusGlowEnabled": false
+  }
+]
